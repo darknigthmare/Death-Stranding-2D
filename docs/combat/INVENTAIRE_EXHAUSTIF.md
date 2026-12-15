@@ -528,3 +528,54 @@ Les trois branches historiques boss/docs/dojo ont été comparées à main sur c
 ### Corrections de rapprochement
 
 L’usine abandonnée (ruined-factory), le laboratoire Heartman, l’atelier Mama et le col Mountain Knot sont déclarés dans content.js. Ne pas les traiter comme des arènes absentes. Le Reverse Trike, le Tri-Cruiser, le camion DS2, le Coffin Board et le DHV Magellan isolé figurent dans les 66 entrées statiques. Les candidats de la file précédente restent des tâches de rapprochement, non des commandes de régénération.
+
+## Passe 3 — les 42 installations DS2
+
+Sources secondaires concordantes : [Push Square](https://www.pushsquare.com/guides/death-stranding-2-all-facilities-locations), [PowerPyx](https://www.powerpyx.com/death-stranding-2-facility-locations-and-unlocks/), [Nerdburglars](https://nerdburglars.net/gameguides/all-42-facility-locations-and-unlocks-in-death-stranding-2/). Nomenclature anglaise conservée pour faciliter le rapprochement. Les installations sont attestées par ces guides ; la référence primaire visuelle reste à relever. 6 Mexique + 36 Australie ; 30 principales + 12 optionnelles. Cette liste remplace la tâche générique de recensement des installations DS2, sans prétendre couvrir tous les points d'intérêt.
+
+| ID | Région | Installation | Accès | Existant / rapprochement |
+|---|---|---|---|---|
+| DS2-FAC-MX-01 | MX | Ciudad Nudo del Norte (C1) | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-MX-02 | MX | Villa Libre | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-MX-03 | MX | The Bokka | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-MX-04 | MX | The Artist | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-MX-05 | MX | C1 South Distribution Centre | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-MX-06 | MX | Former Geophysics Research Lab | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-01 | AU | The Government's Base | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-02 | AU | The Lone Commander | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-03 | AU | Western Environmental Observatory | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-04 | AU | West Fort Knot (F1) | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-05 | AU | Rainbow Valley | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-06 | AU | Rainy's Shelter | Principal | Portrait Rainy existant ; lieu à vérifier |
+| DS2-FAC-AU-07 | AU | The Musician | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-08 | AU | The Inventor | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-09 | AU | Animal Shelter | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-10 | AU | F2 South Distribution Centre | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-11 | AU | Northern Environmental Observatory | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-12 | AU | The Dowser | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-13 | AU | The Architect | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-14 | AU | The Metagenomicist | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-15 | AU | The Fisherman | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-16 | AU | Heartman's Lab | Principal | Arène laboratoire existante DS1 ; version DS2 à distinguer |
+| DS2-FAC-AU-17 | AU | The Pizza Chef | Principal | Portrait du résident déclaré au catalogue ; lieu à vérifier |
+| DS2-FAC-AU-18 | AU | The Data Scientist | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-19 | AU | The Pioneer | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-20 | AU | The Motherhood | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-21 | AU | The Mechanic | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-22 | AU | The Ghost Hunter | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-23 | AU | The Chronobiologist | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-24 | AU | East Fort Knot (F4) | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-25 | AU | The Tar Therapist | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-26 | AU | South Fort Knot (F6) | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-27 | AU | Southern Environmental Observatory | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-28 | AU | F7 North Distribution Centre | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-29 | AU | BPAS | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-30 | AU | The Phantom Smith | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-31 | AU | Eastern Environmental Observatory | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-32 | AU | The Aeronautical Engineer | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-33 | AU | F5 East Distribution Centre | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-34 | AU | Mr. Impossible | Optionnel | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-35 | AU | The Adventurer | Principal | À rapprocher du dépôt ; absence non démontrée |
+| DS2-FAC-AU-36 | AU | Terminal Fort Knot (F8) | Principal | À rapprocher du dépôt ; absence non démontrée |
+
+Pour chaque installation : façade, accès, intérieur attesté, terminal, résident et hologramme si distincts, accessoires, signalétique, météo, sol, collision, parallaxe si adaptation combat pertinente. Ne pas inventer d'intérieur ni imposer un combattant à chaque résident. Les mines, zones hostiles, routes, monorails, sources chaudes, docks et autres points d'intérêt restent un inventaire séparé. Les alias de lieu et de résident ne sont pas des personnages supplémentaires.
