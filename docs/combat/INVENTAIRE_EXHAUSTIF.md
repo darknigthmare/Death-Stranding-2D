@@ -862,3 +862,96 @@ Index de rapprochement, non taxonomie canonique certifiée. Les catégories desc
 ### Grille de production par acteur
 
 Identité et source de scène ; corps entier et échelle ; variantes réellement distinctes ; pièces séparées ; idle, déplacement, anticipation, attaque, récupération, impact, neutralisation ; projectiles et VFX indépendants ; IA et collisions ; sons ; phases de boss et transitions ; intégration campagne et combat selon pertinence ; validation 1:1. Les états capturé/invoqué ne créent pas automatiquement une espèce. Les archétypes IA ne créent pas automatiquement un nouveau modèle. Les noms descriptifs ne doivent pas être présentés comme officiels.
+
+## Passe 7 — personnages, costumes, accessoires et états visuels
+
+Les lignes suivantes sont des unités de comparaison, pas des personnages supplémentaires. Une tenue, un accessoire équipé et une pose narrative ne sont pas automatiquement trois sprites de corps indépendants. Les noms descriptifs sont des cibles de recherche ; les variantes non attestées restent candidates.
+
+| ID | Identité / groupe | Version ou élément | État |
+|---|---|---|---|
+| CST-001 | Sam DS1 | Bridges tenue porteur | Kit ou variante jouable déclaré |
+| CST-002 | Sam DS1 | Tenue Fragile Express | Candidat à confirmer / rapprocher |
+| CST-003 | Sam DS1 | Tenue civile chambre privée | Candidat à confirmer / rapprocher |
+| CST-004 | Sam DS1 | Tenue flashback | Candidat à confirmer / rapprocher |
+| CST-005 | Sam DS1 | Tenue porteur sans équipement | Candidat à confirmer / rapprocher |
+| CST-006 | Sam DS1 | Tenue avec BB | Candidat à confirmer / rapprocher |
+| CST-007 | Sam DS1 | Tenue avec Odradek déployé | Candidat à confirmer / rapprocher |
+| CST-008 | Sam DS1 | Lunettes Sam | Candidat à confirmer / rapprocher |
+| CST-009 | Sam DS1 | Lunettes Ludens | Candidat à confirmer / rapprocher |
+| CST-010 | Sam DS1 | Casquette Bridges | Candidat à confirmer / rapprocher |
+| CST-011 | Sam DS1 | Otter Hood | Candidat à confirmer / rapprocher |
+| CST-012 | Sam DS1 | Santa Hat | Candidat à confirmer / rapprocher |
+| CST-013 | Sam DS1 | Variante Cyberpunk | Candidat à confirmer / rapprocher |
+| CST-014 | Sam DS1 | Valve crossover | Candidat à confirmer / rapprocher |
+| CST-015 | Sam DS1 | Headcrab crossover | Candidat à confirmer / rapprocher |
+| CST-016 | Sam DS1 | Bras Johnny Silverhand | Candidat à confirmer / rapprocher |
+| CST-017 | Sam DS2 | Drawbridge tenue sans manches | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-018 | Sam DS2 | Tenue porteur complète | Candidat à confirmer / rapprocher |
+| CST-019 | Sam DS2 | Tenue claire avec Lou | Candidat à confirmer / rapprocher |
+| CST-020 | Sam DS2 | Tenue civile | Candidat à confirmer / rapprocher |
+| CST-021 | Sam DS2 | Cheveux gris promotionnel (référence distincte) | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-022 | Sam DS2 | Tenue avec Coffin Board | Candidat à confirmer / rapprocher |
+| CST-023 | Sam DS2 | Tenue avec exosquelette | Candidat à confirmer / rapprocher |
+| CST-024 | Sam DS2 | Tenue avec sac modulaire | Candidat à confirmer / rapprocher |
+| CST-025 | Fragile | DS1 tenue Fragile Express | Kit ou variante jouable déclaré |
+| CST-026 | Fragile | DS1 parapluie | Candidat à confirmer / rapprocher |
+| CST-027 | Fragile | DS1 tenue de scène Timefall (référence à relever) | Candidat à confirmer / rapprocher |
+| CST-028 | Fragile | DS2 béret Drawbridge | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-029 | Fragile | DS2 première tenue promotionnelle | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-030 | Fragile | DS2 tenue de capitaine (à confirmer) | Candidat à confirmer / rapprocher |
+| CST-031 | Higgs | DS1 capuche et masque doré | Kit ou variante jouable déclaré |
+| CST-032 | Higgs | DS1 visage découvert | Candidat à confirmer / rapprocher |
+| CST-033 | Higgs | DS1 tenue de duel Grève | Candidat à confirmer / rapprocher |
+| CST-034 | Higgs | DS2 armure rouge visage découvert | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-035 | Higgs | DS2 guitare équipée | Candidat à confirmer / rapprocher |
+| CST-036 | Higgs | DS2 masque ou casque (scène à identifier) | Candidat à confirmer / rapprocher |
+| CST-037 | Cliff | Tenue militaire WWI | Candidat à confirmer / rapprocher |
+| CST-038 | Cliff | Tenue militaire WWII | Candidat à confirmer / rapprocher |
+| CST-039 | Cliff | Tenue militaire Vietnam | Candidat à confirmer / rapprocher |
+| CST-040 | Cliff | Tenue flashback hôpital (à confirmer) | Candidat à confirmer / rapprocher |
+| CST-041 | Cliff | Visage et équipement de commandement | Candidat à confirmer / rapprocher |
+| CST-042 | Die-Hardman | Masque crânien DS1 | Candidat à confirmer / rapprocher |
+| CST-043 | Die-Hardman | Costume Bridges DS1 | Candidat à confirmer / rapprocher |
+| CST-044 | Die-Hardman | Visage découvert DS1 | Candidat à confirmer / rapprocher |
+| CST-045 | Die-Hardman | Tenue militaire flashback | Candidat à confirmer / rapprocher |
+| CST-046 | Die-Hardman | Version DS2 (identité et scène à documenter) | Candidat à confirmer / rapprocher |
+| CST-047 | Mama et Lockne | Mama atelier | Kit ou variante jouable déclaré |
+| CST-048 | Mama et Lockne | Mama viaduc (variante projet) | Kit ou variante jouable déclaré |
+| CST-049 | Mama et Lockne | Mama scène de ruines | Candidat à confirmer / rapprocher |
+| CST-050 | Mama et Lockne | Lockne ingénieure Mountain Knot | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-051 | Mama et Lockne | Lockne portrait | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-052 | Mama et Lockne | Version fusion narrative (représentation à confirmer) | Candidat à confirmer / rapprocher |
+| CST-053 | Heartman | DS1 tenue laboratoire | Candidat à confirmer / rapprocher |
+| CST-054 | Heartman | DS1 dispositif cardiaque | Candidat à confirmer / rapprocher |
+| CST-055 | Heartman | DS1 tenue Grève | Candidat à confirmer / rapprocher |
+| CST-056 | Heartman | DS2 costume bleu | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-057 | Heartman | DS2 dispositif thoracique | Candidat à confirmer / rapprocher |
+| CST-058 | Autres DS1 | Deadman costume sombre | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-059 | Autres DS1 | Deadman tenue médicale (à confirmer) | Candidat à confirmer / rapprocher |
+| CST-060 | Autres DS1 | Amelie robe rouge | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-061 | Autres DS1 | Bridget lit médical | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-062 | Autres DS1 | Bridget tenue présidentielle | Candidat à confirmer / rapprocher |
+| CST-063 | Autres DS1 | Lucy tenue narrative | Candidat à confirmer / rapprocher |
+| CST-064 | Autres DS1 | Igor tenue équipe de récupération | Candidat à confirmer / rapprocher |
+| CST-065 | Autres DS1 | Viktor tenue Bridges | Candidat à confirmer / rapprocher |
+| CST-066 | Autres DS1 | Lou capsule BB | Candidat à confirmer / rapprocher |
+| CST-067 | Autres DS1 | Lou hors capsule (scène narrative) | Candidat à confirmer / rapprocher |
+| CST-068 | Autres DS2 | Tomorrow haut sombre | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-069 | Autres DS2 | Tomorrow robe blanche | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-070 | Autres DS2 | Rainy pull jaune | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-071 | Autres DS2 | Rainy sac et fleurs | Candidat à confirmer / rapprocher |
+| CST-072 | Autres DS2 | Tarman tenue capitaine | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-073 | Autres DS2 | Tarman jumelles et lunettes | Candidat à confirmer / rapprocher |
+| CST-074 | Autres DS2 | Dollman costume bordeaux | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-075 | Autres DS2 | Neil écharpe sombre | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-076 | Autres DS2 | Neil équipement de combat | Candidat à confirmer / rapprocher |
+| CST-077 | Autres DS2 | Lucy haut gris | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-078 | Autres DS2 | Doctor tenue médicale | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-079 | Autres DS2 | The President veste sombre | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+| CST-080 | Autres DS2 | Pizza Chef tenue à documenter | Candidat à confirmer / rapprocher |
+| CST-081 | Autres DS2 | Red Samurai armure et masque | Candidat à confirmer / rapprocher |
+| CST-082 | Autres DS2 | Chat chiral | Base statique apparentée déclarée ; étendue du cadrage à contrôler |
+
+### Contrôle modulaire
+
+Pour chaque identité : version, scène, silhouette, visage, coiffure, tenue, chaussures, accessoires, équipement dorsal, mains, asymétries, palette et état d'usure. Les vues latérales gauche/droite et les poses de campagne partagent un ID de costume. Les références promotionnelles ne remplacent pas automatiquement les modèles finaux. Les variantes projet sont explicitement séparées du canon. Priorité aux corps complets DS2 absents des kits et aux corrections Die-Hardman/Higgs déjà signalées, sous réserve de contrôle individuel.
