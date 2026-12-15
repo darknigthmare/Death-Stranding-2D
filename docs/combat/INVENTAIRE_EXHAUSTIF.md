@@ -774,3 +774,91 @@ Liste de rapprochement détaillée issue de la nomenclature connue du jeu ; réf
 | DS1-EQP-120 | DS1 sac et accessoires | Johnny Silverhand arm crossover | Candidat à rapprocher et confirmer |
 
 Règle de variantes : niveau, édition, modèle, couleur et accessoire sont des dimensions distinctes. Les composants communs ne sont produits qu'une fois lorsque leur géométrie et leur animation sont compatibles. Les candidats crossover doivent être limités aux objets effectivement inclus dans DS/DC.
+
+## Passe 6 — bestiaire, machines et rencontres
+
+Index de rapprochement, non taxonomie canonique certifiée. Les catégories descriptives, variantes et rencontres candidates doivent être confrontées aux scènes et modèles du jeu ; elles ne sont pas déclarées absentes. Une rencontre et son acteur sont deux unités liées, non deux sprites à produire.
+
+| ID | Domaine | Sujet | État |
+|---|---|---|---|
+| BST-001 | DS1 BT | Gazer adulte | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-002 | DS1 BT | Gazer enfant (variante à confirmer) | Candidat à confirmer et rapprocher |
+| BST-003 | DS1 BT | Hunter de goudron | Candidat à confirmer et rapprocher |
+| BST-004 | DS1 BT | Catcher léonin | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-005 | DS1 BT | Catcher aquatique | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-006 | DS1 BT | Catcher baleine | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-007 | DS1 BT | Catcher géant | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-008 | DS1 BT | BT méduse | Candidat à confirmer et rapprocher |
+| BST-009 | DS1 BT | BT doré (variante à préciser) | Candidat à confirmer et rapprocher |
+| BST-010 | DS1 humains | MULE région Est | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-011 | DS1 humains | MULE région Centrale | Candidat à confirmer et rapprocher |
+| BST-012 | DS1 humains | MULE opérateur de scanner | Candidat à confirmer et rapprocher |
+| BST-013 | DS1 humains | MULE conducteur | Candidat à confirmer et rapprocher |
+| BST-014 | DS1 humains | MULE porteur à lance électrique | Candidat à confirmer et rapprocher |
+| BST-015 | DS1 humains | Terroriste armé | Candidat à confirmer et rapprocher |
+| BST-016 | DS1 humains | Terroriste conducteur | Candidat à confirmer et rapprocher |
+| BST-017 | DS1 humains | Terroriste lourd (archétype à confirmer) | Candidat à confirmer et rapprocher |
+| BST-018 | DS1 humains | Homo Demens | Candidat à confirmer et rapprocher |
+| BST-019 | DS1 humains | Cliff soldat WWI | Candidat à confirmer et rapprocher |
+| BST-020 | DS1 humains | Cliff soldat WWII | Candidat à confirmer et rapprocher |
+| BST-021 | DS1 humains | Cliff soldat Vietnam | Candidat à confirmer et rapprocher |
+| BST-022 | DS1 rencontres | Catcher léonin | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-023 | DS1 rencontres | Catcher aquatique | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-024 | DS1 rencontres | Catcher baleine | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-025 | DS1 rencontres | Catcher géant | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-026 | DS1 rencontres | Higgs confrontation South Knot | Candidat à confirmer et rapprocher |
+| BST-027 | DS1 rencontres | Higgs confrontation Edge Knot | Candidat à confirmer et rapprocher |
+| BST-028 | DS1 rencontres | Higgs duel sur la Grève | Candidat à confirmer et rapprocher |
+| BST-029 | DS1 rencontres | Cliff WWI | Candidat à confirmer et rapprocher |
+| BST-030 | DS1 rencontres | Cliff WWII | Candidat à confirmer et rapprocher |
+| BST-031 | DS1 rencontres | Cliff Vietnam | Candidat à confirmer et rapprocher |
+| BST-032 | DS1 rencontres | Camion MULE (adaptation) | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-033 | DS1 rencontres | Convoi MULE (adaptation) | Rencontre jouable déclarée dans README ; acteur et phases à contrôler |
+| BST-034 | DS2 BT | Gazer | Candidat à confirmer et rapprocher |
+| BST-035 | DS2 BT | Hunter | Candidat à confirmer et rapprocher |
+| BST-036 | DS2 BT | Catcher | Candidat à confirmer et rapprocher |
+| BST-037 | DS2 BT | Watcher | Candidat à confirmer et rapprocher |
+| BST-038 | DS2 BT | BT doré (variante à confirmer) | Candidat à confirmer et rapprocher |
+| BST-039 | DS2 BT | BT capturable (état gameplay) | Candidat à confirmer et rapprocher |
+| BST-040 | DS2 BT | BT invoqué (état gameplay) | Candidat à confirmer et rapprocher |
+| BST-041 | DS2 BT | Lord of the Tar Lake (nom à confirmer) | Candidat à confirmer et rapprocher |
+| BST-042 | DS2 humains | Bandit | Candidat à confirmer et rapprocher |
+| BST-043 | DS2 humains | Brigand | Candidat à confirmer et rapprocher |
+| BST-044 | DS2 humains | Armed Survivalist | Candidat à confirmer et rapprocher |
+| BST-045 | DS2 humains | Conducteur hostile | Candidat à confirmer et rapprocher |
+| BST-046 | DS2 humains | Opérateur de tourelle | Candidat à confirmer et rapprocher |
+| BST-047 | DS2 humains | Neil | Candidat à confirmer et rapprocher |
+| BST-048 | DS2 humains | Soldat de Neil | Candidat à confirmer et rapprocher |
+| BST-049 | DS2 humains | Red Samurai | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-050 | DS2 machines | Ghost Mech humanoïde | Candidat à confirmer et rapprocher |
+| BST-051 | DS2 machines | Ghost Mech quadrupède | Candidat à confirmer et rapprocher |
+| BST-052 | DS2 machines | Ghost Mech volant (à confirmer) | Candidat à confirmer et rapprocher |
+| BST-053 | DS2 machines | Ghost Mech à lame | Candidat à confirmer et rapprocher |
+| BST-054 | DS2 machines | Ghost Mech à arme à distance | Candidat à confirmer et rapprocher |
+| BST-055 | DS2 machines | Ghost Mech lourd | Candidat à confirmer et rapprocher |
+| BST-056 | DS2 machines | Ghost Mech géant | Candidat à confirmer et rapprocher |
+| BST-057 | DS2 machines | Drone hostile (identité à confirmer) | Candidat à confirmer et rapprocher |
+| BST-058 | DS2 rencontres candidates | Neil rencontre 1 | Candidat à confirmer et rapprocher |
+| BST-059 | DS2 rencontres candidates | Neil rencontre 2 | Candidat à confirmer et rapprocher |
+| BST-060 | DS2 rencontres candidates | Neil rencontre 3 (nombre à confirmer) | Candidat à confirmer et rapprocher |
+| BST-061 | DS2 rencontres candidates | Higgs guitare | Candidat à confirmer et rapprocher |
+| BST-062 | DS2 rencontres candidates | Higgs confrontation finale | Candidat à confirmer et rapprocher |
+| BST-063 | DS2 rencontres candidates | Red Samurai rencontre | Candidat à confirmer et rapprocher |
+| BST-064 | DS2 rencontres candidates | Grand BT de goudron | Candidat à confirmer et rapprocher |
+| BST-065 | DS2 rencontres candidates | Machine géante | Candidat à confirmer et rapprocher |
+| BST-066 | DS2 rencontres candidates | Rencontres de monorail (à confirmer) | Candidat à confirmer et rapprocher |
+| BST-067 | Faune et compagnons | Cryptobiote DS1 | Candidat à confirmer et rapprocher |
+| BST-068 | Faune et compagnons | Cryptobiote DS2 | Candidat à confirmer et rapprocher |
+| BST-069 | Faune et compagnons | Chat chiral | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-070 | Faune et compagnons | Dollman | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-071 | Faune et compagnons | Buddy Bot | Base statique apparentée déclarée ; correspondance exacte à vérifier |
+| BST-072 | Faune et compagnons | Kangourou | Candidat à confirmer et rapprocher |
+| BST-073 | Faune et compagnons | Koala | Candidat à confirmer et rapprocher |
+| BST-074 | Faune et compagnons | Wombat | Candidat à confirmer et rapprocher |
+| BST-075 | Faune et compagnons | Émeu | Candidat à confirmer et rapprocher |
+| BST-076 | Faune et compagnons | Faune du Mexique (espèces à relever) | Candidat à confirmer et rapprocher |
+| BST-077 | Faune et compagnons | Faune australienne (autres espèces à relever) | Candidat à confirmer et rapprocher |
+
+### Grille de production par acteur
+
+Identité et source de scène ; corps entier et échelle ; variantes réellement distinctes ; pièces séparées ; idle, déplacement, anticipation, attaque, récupération, impact, neutralisation ; projectiles et VFX indépendants ; IA et collisions ; sons ; phases de boss et transitions ; intégration campagne et combat selon pertinence ; validation 1:1. Les états capturé/invoqué ne créent pas automatiquement une espèce. Les archétypes IA ne créent pas automatiquement un nouveau modèle. Les noms descriptifs ne doivent pas être présentés comme officiels.
