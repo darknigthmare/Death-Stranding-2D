@@ -431,3 +431,100 @@ Chaque ligne est un candidat à vérifier contre les œuvres, les sources et tou
 ## Critères de clôture
 
 ID stable, œuvre/version/scène, rôle, source, chemin asset, état fiche/statique/animation/intégration/jouabilité/QA 1:1, dépendances, priorité. Séparer variantes de costumes, identités et alias. Contrôler les trois branches checkpoint, la campagne et les manifestes, puis chaque fichier. Les œuvres annoncées et les romans non lus ne sont pas déclarés exhaustifs.
+
+## Passe 2 — rapprochement des configurations et compléments originaux
+
+### Configurations déclarées dans content.js
+
+| ID moteur | Lieu / description | État |
+|---|---|---|
+| shore | Rivage de la Grève | Déclaré dans le moteur ; recette non répétée |
+| terminal | Réseau Bridges | Déclaré dans le moteur ; recette non répétée |
+| terminal-linked | Centre de distribution · reconstitution du simulateur | Déclaré dans le moteur ; recette non répétée |
+| terminal-hangar | Centre de distribution · zone intérieure reconstituée | Déclaré dans le moteur ; recette non répétée |
+| battlefield | Mémoire de Cliff | Déclaré dans le moteur ; recette non répétée |
+| mule-camp | Camp de récupération | Déclaré dans le moteur ; recette non répétée |
+| mule-camp-dry | Camp de récupération · temps sec | Déclaré dans le moteur ; recette non répétée |
+| heartman-lab | Refuge de Heartman | Déclaré dans le moteur ; recette non répétée |
+| mama-workshop | Atelier de Bridges | Déclaré dans le moteur ; recette non répétée |
+| ruined-factory | Complexe abandonné | Déclaré dans le moteur ; recette non répétée |
+| timefall-shelter | Halte des porteurs | Déclaré dans le moteur ; recette non répétée |
+| tar-basin | Vestiges industriels | Déclaré dans le moteur ; recette non répétée |
+| mountain-pass | Col de Mountain Knot | Déclaré dans le moteur ; recette non répétée |
+| port-knot | Région Est · quai portuaire | Déclaré dans le moteur ; recette non répétée |
+| incinerator | Région Est · aire de service | Déclaré dans le moteur ; recette non répétée |
+| south-knot-ruins | Région centrale · ruines | Déclaré dans le moteur ; recette non répétée |
+| timefall-farm | Région centrale · exploitation agricole | Déclaré dans le moteur ; recette non répétée |
+| mountain-knot-approach | Approche montagneuse · région centrale | Déclaré dans le moteur ; recette non répétée |
+| magellan-ds2 | On the Beach · berge au couchant | Déclaré dans le moteur ; recette non répétée |
+| plate-gate-ds2 | On the Beach · Plate Gate | Déclaré dans le moteur ; recette non répétée |
+| sandstorm-ds2 | On the Beach · lisière urbaine | Déclaré dans le moteur ; recette non répétée |
+| dunes-ds2 | On the Beach · désert | Déclaré dans le moteur ; recette non répétée |
+| firing-range-dc | Director’s Cut · stand de tir | Déclaré dans le moteur ; recette non répétée |
+| night-viaduct-ds2 | On the Beach · paysage nocturne | Déclaré dans le moteur ; recette non répétée |
+| red-ravine-ds2 | On the Beach · vision du ravin | Déclaré dans le moteur ; recette non répétée |
+
+### Autres fiches originales (section 10 de la bible extension)
+
+| ID | Nom | État |
+|---|---|---|
+| ldm-prop-balise-secours | Balise de secours | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-bobine-sauvetage | Bobine de sauvetage | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-caisson-filtres | Caisson de filtres | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-batterie-refuge | Batterie de refuge | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-collecteur-pluie | Collecteur de pluie | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-terminal-local | Terminal de commande locale | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-caisse-leurre | Caisse leurre | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-borne-passage | Borne de passage | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-etui-temoignage | Étui de témoignage | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-butte-atelier | Butée d’atelier | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-ancrage-roche | Ancrage de roche | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-armoire-isolante | Armoire isolante | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-recu-papier | Reçu de livraison | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-lit-camp | Lit de camp | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-filtre-usage | Filtre usagé | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-filtre-neuf | Filtre neuf | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-caisson-outils | Caisson d’outils | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-panneau-trajet | Panneau de trajet | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-balise-meteo | Balise météo | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-prop-scelle-restaure | Scellé restitué | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-anneau-rappel | Anneau de rappel | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-support-caisson | Support de caisson | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-trousse-tri | Trousse de tri | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-repeteur-local | Répéteur local | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-abri-compact | Écran de passage | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-perche-reprise | Perche de reprise | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-marqueur-piste | Marqueur de piste | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-pince-sangle | Pince de sangle | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-coin-maintenance | Coin de maintenance | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-gadget-etui-copie | Étui de copie | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-vehicle-tracteur-cotier | Tracteur côtier de secours | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-vehicle-navette-fret | Navette de fret locale | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-vehicle-plateforme-remorquage | Plateforme de remorquage | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-vehicle-atelier-roulant | Atelier roulant | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-scanner-pulse | Impulsion de capteur | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-restraint-cable | Boucle de retenue | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-decoy-case | Caisse leurre lancée | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-restraint-net | Filet de retenue | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-sensor-puck | Palet capteur | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-stun-cartridge | Cartouche de simulation | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-winch-hook | Crochet sécurisé | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-tar-palm | Paume de poix | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-tar-droplet | Goutte de poix | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-tar-ripple | Ride de poix | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-smoke-capsule | Capsule de fumée | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-projectile-hematic-sim | Capsule hématique simulée | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-scelles | Scellés intacts | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-parades | La bonne tension | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-filtres | Changer sans perdre | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-balises | Une lumière chacun | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-horde | Dernière relève | Fiche existante ; asset et intégration à rapprocher individuellement |
+| ldm-bonus-freinage | Arrêt au repère | Fiche existante ; asset et intégration à rapprocher individuellement |
+
+### Comparaison des checkpoints
+
+Les trois branches historiques boss/docs/dojo ont été comparées à main sur content.js, static-assets-data.js, BIBLE_COMBAT.md, REGISTRE_PRODUCTION.md et README.md (20 lectures). Les deux JS ont une empreinte commune aux trois checkpoints, différente de main. Les trois documents ont trois empreintes distinctes : main, checkpoint docs, checkpoints boss/dojo. Cela établit des divergences de fichiers, pas une liste de contenus exclusifs ni une preuve d'antériorité Git. Aucun checkpoint fusionné.
+
+### Corrections de rapprochement
+
+L’usine abandonnée (ruined-factory), le laboratoire Heartman, l’atelier Mama et le col Mountain Knot sont déclarés dans content.js. Ne pas les traiter comme des arènes absentes. Le Reverse Trike, le Tri-Cruiser, le camion DS2, le Coffin Board et le DHV Magellan isolé figurent dans les 66 entrées statiques. Les candidats de la file précédente restent des tâches de rapprochement, non des commandes de régénération.
