@@ -955,3 +955,108 @@ Les lignes suivantes sont des unités de comparaison, pas des personnages suppl�
 ### Contrôle modulaire
 
 Pour chaque identité : version, scène, silhouette, visage, coiffure, tenue, chaussures, accessoires, équipement dorsal, mains, asymétries, palette et état d'usure. Les vues latérales gauche/droite et les poses de campagne partagent un ID de costume. Les références promotionnelles ne remplacent pas automatiquement les modèles finaux. Les variantes projet sont explicitement séparées du canon. Priorité aux corps complets DS2 absents des kits et aux corrections Die-Hardman/Higgs déjà signalées, sous réserve de contrôle individuel.
+
+## Passe 8 — transports, infrastructures et environnement DS2
+
+Les modèles et noms non vérifiés sont des candidats. Les composants et états de production sont des propositions techniques, pas des objets canoniques supplémentaires. Ne pas déduire une absence du seul catalogue statique.
+
+| ID | Domaine | Sujet | État |
+|---|---|---|---|
+| TRN-001 | Véhicules DS2 | Tri-Cruiser | Correspondance statique déclarée ; animation et intégration à contrôler |
+| TRN-002 | Véhicules DS2 | Pickup Off-Roader | Candidat à confirmer et rapprocher |
+| TRN-003 | Véhicules DS2 | Coffin Board | Correspondance statique déclarée ; animation et intégration à contrôler |
+| TRN-004 | Véhicules DS2 | DHV Magellan | Correspondance statique déclarée ; animation et intégration à contrôler |
+| TRN-005 | Véhicules DS2 | Monorail Yamato | Correspondance statique déclarée ; animation et intégration à contrôler |
+| TRN-006 | Véhicules DS2 | Wagon de fret | Candidat à confirmer et rapprocher |
+| TRN-007 | Véhicules DS2 | Module de transport de véhicule | Candidat à confirmer et rapprocher |
+| TRN-008 | Composants de production (non nouveaux modèles canoniques) | Roue avant Tri-Cruiser | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-009 | Composants de production (non nouveaux modèles canoniques) | Roues arrière Tri-Cruiser | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-010 | Composants de production (non nouveaux modèles canoniques) | Suspension | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-011 | Composants de production (non nouveaux modèles canoniques) | Guidon | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-012 | Composants de production (non nouveaux modèles canoniques) | Châssis | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-013 | Composants de production (non nouveaux modèles canoniques) | Siège | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-014 | Composants de production (non nouveaux modèles canoniques) | Compartiment batterie | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-015 | Composants de production (non nouveaux modèles canoniques) | Support de fret | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-016 | Composants de production (non nouveaux modèles canoniques) | Phares | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-017 | Composants de production (non nouveaux modèles canoniques) | Pneus Pickup | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-018 | Composants de production (non nouveaux modèles canoniques) | Portes Pickup | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-019 | Composants de production (non nouveaux modèles canoniques) | Benne Pickup | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-020 | Composants de production (non nouveaux modèles canoniques) | Cabine Pickup | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-021 | Composants de production (non nouveaux modèles canoniques) | Pare-brise | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-022 | Composants de production (non nouveaux modèles canoniques) | Armement embarqué | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-023 | Composants de production (non nouveaux modèles canoniques) | Support armement | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-024 | Composants de production (non nouveaux modèles canoniques) | Coque Magellan | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-025 | Composants de production (non nouveaux modèles canoniques) | Passerelle Magellan | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-026 | Composants de production (non nouveaux modèles canoniques) | Sas Magellan | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-027 | Composants de production (non nouveaux modèles canoniques) | Hangar Magellan | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-028 | Composants de production (non nouveaux modèles canoniques) | Module propulsion Magellan | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-029 | Composants de production (non nouveaux modèles canoniques) | Rampe de chargement | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-030 | Composants de production (non nouveaux modèles canoniques) | Cabine monorail | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-031 | Composants de production (non nouveaux modèles canoniques) | Attelage wagon | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-032 | Composants de production (non nouveaux modèles canoniques) | Rail | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-033 | Composants de production (non nouveaux modèles canoniques) | Support de rail | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-034 | Structures et traversée DS2 (candidats) | PCC | Candidat à confirmer et rapprocher |
+| TRN-035 | Structures et traversée DS2 (candidats) | Postbox | Candidat à confirmer et rapprocher |
+| TRN-036 | Structures et traversée DS2 (candidats) | Watchtower | Candidat à confirmer et rapprocher |
+| TRN-037 | Structures et traversée DS2 (candidats) | Generator | Candidat à confirmer et rapprocher |
+| TRN-038 | Structures et traversée DS2 (candidats) | Bridge | Candidat à confirmer et rapprocher |
+| TRN-039 | Structures et traversée DS2 (candidats) | Timefall Shelter | Candidat à confirmer et rapprocher |
+| TRN-040 | Structures et traversée DS2 (candidats) | Safe House | Candidat à confirmer et rapprocher |
+| TRN-041 | Structures et traversée DS2 (candidats) | Zip-line | Candidat à confirmer et rapprocher |
+| TRN-042 | Structures et traversée DS2 (candidats) | Chiral Bridge | Candidat à confirmer et rapprocher |
+| TRN-043 | Structures et traversée DS2 (candidats) | Cargo Catapult | Candidat à confirmer et rapprocher |
+| TRN-044 | Structures et traversée DS2 (candidats) | Jump Ramp | Candidat à confirmer et rapprocher |
+| TRN-045 | Structures et traversée DS2 (candidats) | Auto-Paver | Candidat à confirmer et rapprocher |
+| TRN-046 | Structures et traversée DS2 (candidats) | Mine | Candidat à confirmer et rapprocher |
+| TRN-047 | Structures et traversée DS2 (candidats) | Station de monorail | Candidat à confirmer et rapprocher |
+| TRN-048 | Structures et traversée DS2 (candidats) | Terminal de fret | Candidat à confirmer et rapprocher |
+| TRN-049 | Structures et traversée DS2 (candidats) | Source chaude | Candidat à confirmer et rapprocher |
+| TRN-050 | Structures et traversée DS2 (candidats) | Plate Gate | Candidat à confirmer et rapprocher |
+| TRN-051 | Structures et traversée DS2 (candidats) | Ladder | Candidat à confirmer et rapprocher |
+| TRN-052 | Structures et traversée DS2 (candidats) | Climbing Anchor | Candidat à confirmer et rapprocher |
+| TRN-053 | Structures et traversée DS2 (candidats) | Portable Chiral Bridge (nom à confirmer) | Candidat à confirmer et rapprocher |
+| TRN-054 | Portage et équipement DS2 (candidats) | Battle Skeleton | Candidat à confirmer et rapprocher |
+| TRN-055 | Portage et équipement DS2 (candidats) | Boost Skeleton | Candidat à confirmer et rapprocher |
+| TRN-056 | Portage et équipement DS2 (candidats) | Bokka Skeleton | Candidat à confirmer et rapprocher |
+| TRN-057 | Portage et équipement DS2 (candidats) | Floating Carrier | Candidat à confirmer et rapprocher |
+| TRN-058 | Portage et équipement DS2 (candidats) | Backpack | Candidat à confirmer et rapprocher |
+| TRN-059 | Portage et équipement DS2 (candidats) | Backpack Cover | Candidat à confirmer et rapprocher |
+| TRN-060 | Portage et équipement DS2 (candidats) | Extra Battery | Candidat à confirmer et rapprocher |
+| TRN-061 | Portage et équipement DS2 (candidats) | Grenade Pouch | Candidat à confirmer et rapprocher |
+| TRN-062 | Portage et équipement DS2 (candidats) | Utility Pouch | Candidat à confirmer et rapprocher |
+| TRN-063 | Portage et équipement DS2 (candidats) | Stabilizer | Candidat à confirmer et rapprocher |
+| TRN-064 | Portage et équipement DS2 (candidats) | Odradek | Candidat à confirmer et rapprocher |
+| TRN-065 | Portage et équipement DS2 (candidats) | BB pod | Candidat à confirmer et rapprocher |
+| TRN-066 | Portage et équipement DS2 (candidats) | Blood Bag | Candidat à confirmer et rapprocher |
+| TRN-067 | Portage et équipement DS2 (candidats) | Container Repair Spray | Candidat à confirmer et rapprocher |
+| TRN-068 | Portage et équipement DS2 (candidats) | Canteen | Candidat à confirmer et rapprocher |
+| TRN-069 | Portage et équipement DS2 (candidats) | Boots | Candidat à confirmer et rapprocher |
+| TRN-070 | Portage et équipement DS2 (candidats) | Gloves | Candidat à confirmer et rapprocher |
+| TRN-071 | Portage et équipement DS2 (candidats) | Armor Plate | Candidat à confirmer et rapprocher |
+| TRN-072 | Portage et équipement DS2 (candidats) | Chiral Crystal | Candidat à confirmer et rapprocher |
+| TRN-073 | Portage et équipement DS2 (candidats) | Cargo Container | Candidat à confirmer et rapprocher |
+| TRN-074 | Portage et équipement DS2 (candidats) | Cargo Capsule | Correspondance statique déclarée ; animation et intégration à contrôler |
+| TRN-075 | Portage et équipement DS2 (candidats) | Animal Transport Cage | Candidat à confirmer et rapprocher |
+| TRN-076 | Environnement et états (unités de production) | Timefall pluie | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-077 | Environnement et états (unités de production) | Timefall neige | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-078 | Environnement et états (unités de production) | Tempête de sable | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-079 | Environnement et états (unités de production) | Crue | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-080 | Environnement et états (unités de production) | Courant de rivière | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-081 | Environnement et états (unités de production) | Séisme | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-082 | Environnement et états (unités de production) | Glissement de terrain | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-083 | Environnement et états (unités de production) | Incendie | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-084 | Environnement et états (unités de production) | Fumée | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-085 | Environnement et états (unités de production) | Brouillard | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-086 | Environnement et états (unités de production) | Goudron calme | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-087 | Environnement et états (unités de production) | Goudron agité | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-088 | Environnement et états (unités de production) | Cristaux chiraux | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-089 | Environnement et états (unités de production) | Arc-en-ciel inversé | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-090 | Environnement et états (unités de production) | Traces BT | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-091 | Environnement et états (unités de production) | Empreintes goudron | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-092 | Environnement et états (unités de production) | Voidout | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-093 | Environnement et états (unités de production) | Cratère | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-094 | Environnement et états (unités de production) | Transition Grève | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-095 | Environnement et états (unités de production) | Éclairage nocturne | Unité technique proposée ; applicabilité et géométrie à vérifier |
+| TRN-096 | Environnement et états (unités de production) | Éclairage diurne | Unité technique proposée ; applicabilité et géométrie à vérifier |
+
+Contrôler les modules existants avant découpe. Un véhicule reçoit des vues cohérentes, pivots, collisions, animations de déplacement et états de chargement selon son rôle. Les effets environnementaux sont partagés entre stages quand compatibles. Les structures héritées de DS1 doivent être confirmées dans DS2 avant attribution canonique.
