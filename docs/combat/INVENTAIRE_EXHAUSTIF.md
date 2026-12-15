@@ -645,3 +645,132 @@ Références : [guide armement Push Square](https://www.pushsquare.com/guides/de
 | DS2-WPN-057 | Embarquées | Rocket Launcher | Attesté par guide ; asset et intégration à rapprocher |
 
 Production : corps de l’objet, composants visibles par niveau, pose tenue, projectile ou effet détaché, impact, son, icône HUD, animation et validation contre capture de la version exacte. Ne pas dupliquer une munition partagée. Les armes ennemies et objets non fabricables restent un registre distinct.
+
+## Passe 5 — DS1 / Director’s Cut : armes, portage, structures, transports et accessoires
+
+Liste de rapprochement détaillée issue de la nomenclature connue du jeu ; références primaires et niveaux exacts à confirmer individuellement. Les noms incertains sont explicitement signalés. Aucun candidat n'est déclaré manquant sans contrôle des fichiers.
+
+| ID | Famille | Élément | État |
+|---|---|---|---|
+| DS1-EQP-001 | DS1 armes | Handgun Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-002 | DS1 armes | Handgun Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-003 | DS1 armes | Anti-BT Handgun Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-004 | DS1 armes | Anti-BT Handgun Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-005 | DS1 armes | Assault Rifle Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-006 | DS1 armes | Assault Rifle Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-007 | DS1 armes | Assault Rifle Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-008 | DS1 armes | Non-lethal Assault Rifle Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-009 | DS1 armes | Non-lethal Assault Rifle Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-010 | DS1 armes | Non-lethal Assault Rifle Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-011 | DS1 armes | Shotgun Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-012 | DS1 armes | Shotgun Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-013 | DS1 armes | Riot Shotgun Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-014 | DS1 armes | Riot Shotgun Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-015 | DS1 armes | Bola Gun Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-016 | DS1 armes | Bola Gun Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-017 | DS1 armes | Sticky Gun | Candidat à rapprocher et confirmer |
+| DS1-EQP-018 | DS1 armes | Grenade Launcher | Candidat à rapprocher et confirmer |
+| DS1-EQP-019 | DS1 armes | Remote Detonation Grenade Launcher | Candidat à rapprocher et confirmer |
+| DS1-EQP-020 | DS1 armes | Multi-Rocket Launcher | Candidat à rapprocher et confirmer |
+| DS1-EQP-021 | DS1 armes | Quadruple Rocket Launcher | Candidat à rapprocher et confirmer |
+| DS1-EQP-022 | DS1 armes | Maser Gun DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-023 | DS1 armes | Strand | Candidat à rapprocher et confirmer |
+| DS1-EQP-024 | DS1 grenades | Hematic Grenade Lv1 | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-025 | DS1 grenades | Hematic Grenade Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-026 | DS1 grenades | Custom Hematic Grenade | Candidat à rapprocher et confirmer |
+| DS1-EQP-027 | DS1 grenades | EX Grenade 0 | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-028 | DS1 grenades | EX Grenade 1 | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-029 | DS1 grenades | EX Grenade 2 | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-030 | DS1 grenades | EX Grenade 1+ | Candidat à rapprocher et confirmer |
+| DS1-EQP-031 | DS1 grenades | Smoke Grenade Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-032 | DS1 grenades | Smoke Grenade Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-033 | DS1 grenades | Stun Bomb | Candidat à rapprocher et confirmer |
+| DS1-EQP-034 | DS1 grenades | Remote Stun Bomb | Candidat à rapprocher et confirmer |
+| DS1-EQP-035 | DS1 grenades | Grenade | Candidat à rapprocher et confirmer |
+| DS1-EQP-036 | DS1 portage | Power Skeleton Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-037 | DS1 portage | Power Skeleton Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-038 | DS1 portage | Power Skeleton Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-039 | DS1 portage | Speed Skeleton Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-040 | DS1 portage | Speed Skeleton Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-041 | DS1 portage | Speed Skeleton Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-042 | DS1 portage | All-Terrain Skeleton Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-043 | DS1 portage | All-Terrain Skeleton Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-044 | DS1 portage | All-Terrain Skeleton Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-045 | DS1 portage | Support Skeleton DC | Candidat à rapprocher et confirmer |
+| DS1-EQP-046 | DS1 portage | Floating Carrier Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-047 | DS1 portage | Floating Carrier Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-048 | DS1 portage | Bridges Boots Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-049 | DS1 portage | Bridges Boots Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-050 | DS1 portage | Bridges Boots Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-051 | DS1 portage | Chiral Boots | Candidat à rapprocher et confirmer |
+| DS1-EQP-052 | DS1 portage | MULE Boots | Candidat à rapprocher et confirmer |
+| DS1-EQP-053 | DS1 portage | Omnireflector Boots (nom à vérifier) | Candidat à rapprocher et confirmer |
+| DS1-EQP-054 | DS1 portage | Power Gloves | Candidat à rapprocher et confirmer |
+| DS1-EQP-055 | DS1 portage | Gravity Gloves crossover | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-056 | DS1 portage | Armor Plate Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-057 | DS1 portage | Armor Plate Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-058 | DS1 portage | Armor Plate Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-059 | DS1 portage | Armor Plate Lv4 | Candidat à rapprocher et confirmer |
+| DS1-EQP-060 | DS1 portage | Oxygen Mask | Candidat à rapprocher et confirmer |
+| DS1-EQP-061 | DS1 portage | Thermal Pad | Candidat à rapprocher et confirmer |
+| DS1-EQP-062 | DS1 portage | Climbing Anchor Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-063 | DS1 portage | Climbing Anchor Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-064 | DS1 portage | Ladder | Candidat à rapprocher et confirmer |
+| DS1-EQP-065 | DS1 portage | Container Repair Spray | Candidat à rapprocher et confirmer |
+| DS1-EQP-066 | DS1 portage | Blood Bag | Candidat à rapprocher et confirmer |
+| DS1-EQP-067 | DS1 portage | High-Capacity Blood Bag | Candidat à rapprocher et confirmer |
+| DS1-EQP-068 | DS1 portage | Cryptobiote | Candidat à rapprocher et confirmer |
+| DS1-EQP-069 | DS1 portage | Canteen | Candidat à rapprocher et confirmer |
+| DS1-EQP-070 | DS1 constructions | PCC Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-071 | DS1 constructions | PCC Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-072 | DS1 constructions | Postbox | Candidat à rapprocher et confirmer |
+| DS1-EQP-073 | DS1 constructions | Watchtower | Candidat à rapprocher et confirmer |
+| DS1-EQP-074 | DS1 constructions | Generator | Candidat à rapprocher et confirmer |
+| DS1-EQP-075 | DS1 constructions | Bridge | Candidat à rapprocher et confirmer |
+| DS1-EQP-076 | DS1 constructions | Timefall Shelter | Candidat à rapprocher et confirmer |
+| DS1-EQP-077 | DS1 constructions | Safe House | Candidat à rapprocher et confirmer |
+| DS1-EQP-078 | DS1 constructions | Zip-line | Candidat à rapprocher et confirmer |
+| DS1-EQP-079 | DS1 constructions | Chiral Bridge DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-080 | DS1 constructions | Cargo Catapult DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-081 | DS1 constructions | Jump Ramp DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-082 | DS1 constructions | Auto-Paver | Candidat à rapprocher et confirmer |
+| DS1-EQP-083 | DS1 véhicules | Reverse Trike | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-084 | DS1 véhicules | Reverse Trike Long Range | Candidat à rapprocher et confirmer |
+| DS1-EQP-085 | DS1 véhicules | Reverse Trike Defensive | Candidat à rapprocher et confirmer |
+| DS1-EQP-086 | DS1 véhicules | Reverse Trike Transporter DC | Candidat à rapprocher et confirmer |
+| DS1-EQP-087 | DS1 véhicules | Reverse Trike Ride type | Candidat à rapprocher et confirmer |
+| DS1-EQP-088 | DS1 véhicules | Reverse Trike Cyberpunk | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-089 | DS1 véhicules | MULE Truck | Rencontre boss camion déclarée ; modèle de transport à vérifier |
+| DS1-EQP-090 | DS1 véhicules | Bridges Truck | Candidat à rapprocher et confirmer |
+| DS1-EQP-091 | DS1 véhicules | Truck Long Range Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-092 | DS1 véhicules | Truck Long Range Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-093 | DS1 véhicules | Truck Long Range Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-094 | DS1 véhicules | Truck Defensive | Candidat à rapprocher et confirmer |
+| DS1-EQP-095 | DS1 véhicules | Roadster DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-096 | DS1 véhicules | Roadster Long Range DC | Candidat à rapprocher et confirmer |
+| DS1-EQP-097 | DS1 véhicules | Buddy Bot DC | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-098 | DS1 véhicules | Lambda Truck crossover | Correspondance statique déclarée ; intégration à contrôler |
+| DS1-EQP-099 | DS1 sac et accessoires | Extra Battery Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-100 | DS1 sac et accessoires | Extra Battery Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-101 | DS1 sac et accessoires | Extra Battery Lv3 | Candidat à rapprocher et confirmer |
+| DS1-EQP-102 | DS1 sac et accessoires | Extra Battery Lv4 (DC à confirmer) | Candidat à rapprocher et confirmer |
+| DS1-EQP-103 | DS1 sac et accessoires | Grenade Pouch | Candidat à rapprocher et confirmer |
+| DS1-EQP-104 | DS1 sac et accessoires | Large Grenade Pouch | Candidat à rapprocher et confirmer |
+| DS1-EQP-105 | DS1 sac et accessoires | Utility Pouch | Candidat à rapprocher et confirmer |
+| DS1-EQP-106 | DS1 sac et accessoires | Spare Ammo Container | Candidat à rapprocher et confirmer |
+| DS1-EQP-107 | DS1 sac et accessoires | Backpack Cover Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-108 | DS1 sac et accessoires | Backpack Cover Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-109 | DS1 sac et accessoires | Stabilizer Lv1 | Candidat à rapprocher et confirmer |
+| DS1-EQP-110 | DS1 sac et accessoires | Stabilizer Lv2 | Candidat à rapprocher et confirmer |
+| DS1-EQP-111 | DS1 sac et accessoires | Stabilizer Lv3 DC | Candidat à rapprocher et confirmer |
+| DS1-EQP-112 | DS1 sac et accessoires | Harmonica | Candidat à rapprocher et confirmer |
+| DS1-EQP-113 | DS1 sac et accessoires | Ludens Mask sunglasses | Candidat à rapprocher et confirmer |
+| DS1-EQP-114 | DS1 sac et accessoires | Sam sunglasses | Candidat à rapprocher et confirmer |
+| DS1-EQP-115 | DS1 sac et accessoires | Cap | Candidat à rapprocher et confirmer |
+| DS1-EQP-116 | DS1 sac et accessoires | Otter Hood | Candidat à rapprocher et confirmer |
+| DS1-EQP-117 | DS1 sac et accessoires | Santa Hat | Candidat à rapprocher et confirmer |
+| DS1-EQP-118 | DS1 sac et accessoires | Valve crossover | Candidat à rapprocher et confirmer |
+| DS1-EQP-119 | DS1 sac et accessoires | Headcrab crossover | Candidat à rapprocher et confirmer |
+| DS1-EQP-120 | DS1 sac et accessoires | Johnny Silverhand arm crossover | Candidat à rapprocher et confirmer |
+
+Règle de variantes : niveau, édition, modèle, couleur et accessoire sont des dimensions distinctes. Les composants communs ne sont produits qu'une fois lorsque leur géométrie et leur animation sont compatibles. Les candidats crossover doivent être limités aux objets effectivement inclus dans DS/DC.
