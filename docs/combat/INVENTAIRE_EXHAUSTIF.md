@@ -579,3 +579,69 @@ Sources secondaires concordantes : [Push Square](https://www.pushsquare.com/guid
 | DS2-FAC-AU-36 | AU | Terminal Fort Knot (F8) | Principal | À rapprocher du dépôt ; absence non démontrée |
 
 Pour chaque installation : façade, accès, intérieur attesté, terminal, résident et hologramme si distincts, accessoires, signalétique, météo, sol, collision, parallaxe si adaptation combat pertinente. Ne pas inventer d'intérieur ni imposer un combattant à chaque résident. Les mines, zones hostiles, routes, monorails, sources chaudes, docks et autres points d'intérêt restent un inventaire séparé. Les alias de lieu et de résident ne sont pas des personnages supplémentaires.
+
+## Passe 4 — armement DS2, variantes et niveaux
+
+Références : [guide armement Push Square](https://www.pushsquare.com/guides/death-stranding-2-all-weapons-and-how-to-get-them), complété par [récompenses PowerPyx](https://www.powerpyx.com/death-stranding-2-facility-locations-and-unlocks/) pour Phantom Gas Grenade et Rocket Launcher embarqué. Index des noms de jeu, sans reproduction des descriptions. Les variantes sont distinctes mais peuvent partager des composants. Les IDs sont documentaires.
+
+| ID | Famille | Modèle | État du rapprochement |
+|---|---|---|---|
+| DS2-WPN-001 | Poing | Maser Handgun | Objet fixe et décharge fixe déclarés |
+| DS2-WPN-002 | Poing | Machine Pistol | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-003 | Poing | SL Machine Pistol [MP] | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-004 | Poing | Grenade Pistol | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-005 | Poing | SL Tranq Handgun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-006 | Poing | Big-Bore Handgun [MP] | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-007 | Fusils et outils | Assault Rifle [MP] Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-008 | Fusils et outils | Assault Rifle [MP] Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-009 | Fusils et outils | LW Assault Rifle [MP] Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-010 | Fusils et outils | LW Assault Rifle [MP] Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-011 | Fusils et outils | SL-LW Assault Rifle [MP] Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-012 | Fusils et outils | Machine Gun [MP] Lv1 | MP signalée non livrée dans README ; niveau à vérifier |
+| DS2-WPN-013 | Fusils et outils | Machine Gun [MP] Lv2 | MP signalée non livrée dans README ; niveau à vérifier |
+| DS2-WPN-014 | Fusils et outils | Sticky Gun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-015 | Fusils et outils | Bola Gun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-016 | Fusils et outils | Bola Stun Gun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-017 | Pompe | Shotgun [MP] Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-018 | Pompe | Shotgun [MP] Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-019 | Pompe | LW Shotgun [MP] Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-020 | Pompe | LW Shotgun [MP] Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-021 | Précision | Tranq Sniper Rifle | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-022 | Précision | LW Tranq Sniper Rifle | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-023 | Lanceurs | Grenade Launcher [MP] | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-024 | Lanceurs | RD Grenade Launcher [MP] | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-025 | Lanceurs | Multirocket Launcher | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-026 | Lanceurs | Quadruple Rocket Launcher | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-027 | Grenades | Blood Grenade Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-028 | Grenades | Blood Grenade Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-029 | Grenades | EX Grenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-030 | Grenades | Smoke Grenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-031 | Grenades | MP Grenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-032 | Grenades | Decoy Hologrenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-033 | Grenades | Stealth Hologrenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-034 | Grenades | BT Hologrenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-035 | Grenades | EX Capture Grenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-036 | Grenades | Stun Bomb | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-037 | Grenades | Remote Stun Bomb | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-038 | Grenades | Phantom Gas Grenade | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-039 | Mêlée | Custom Electric Rod | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-040 | Mêlée | Custom High-Voltage Rod | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-041 | Mêlée | Custom Twin Rod | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-042 | Mêlée | Combat Power Gloves Lv1 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-043 | Mêlée | Combat Power Gloves Lv2 | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-044 | Lancer et autonome | Blood Boomerang | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-045 | Lancer et autonome | Electric Trap | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-046 | Lancer et autonome | Dog Mine | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-047 | Lancer et autonome | Rubber Pizza | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-048 | Lancer et autonome | Rocket Box [MP] | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-049 | Lancer et autonome | Floating Sentry Gun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-050 | Spéciales | Tar Cannon | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-051 | Spéciales | Chiral Shock Cannon | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-052 | Spéciales | Battle Guitar | Guitare isolée déclarée ; correspondance de modèle à vérifier |
+| DS2-WPN-053 | Embarquées | Sticky Cannon | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-054 | Embarquées | Heavy Machine Gun | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-055 | Embarquées | Chiral Cannon | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-056 | Embarquées | Mortar | Attesté par guide ; asset et intégration à rapprocher |
+| DS2-WPN-057 | Embarquées | Rocket Launcher | Attesté par guide ; asset et intégration à rapprocher |
+
+Production : corps de l’objet, composants visibles par niveau, pose tenue, projectile ou effet détaché, impact, son, icône HUD, animation et validation contre capture de la version exacte. Ne pas dupliquer une munition partagée. Les armes ennemies et objets non fabricables restent un registre distinct.
