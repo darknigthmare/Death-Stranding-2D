@@ -1,0 +1,433 @@
+# Inventaire maître de la franchise — audit initial du 15 décembre 2026
+
+Annexe de la [bible](BIBLE_COMBAT.md), du [registre de production](REGISTRE_PRODUCTION.md) et du [registre univers](UNIVERS_DS.md). **Inventaire évolutif, non exhaustif à ce stade.** Les candidats non rapprochés ne sont pas déclarés absents ni attestés individuellement. Les fichiers binaires et la fidélité visuelle ne sont pas contrôlés dans cette passe.
+
+## Existant jouable déclaré par README
+
+Sam, Fragile, Higgs, Cliff, MULE, Die-Hardman, Mama, Heartman (DS1), Balise (original). Boss : Catcher léonin, aquatique, baleine, géant, camion MULE, convoi MULE, Consignateur. 45 configurations dont 20 originales statiques. 10 modes. Les états sont documentaires, pas une nouvelle recette.
+
+## Catalogue statique — 66 entrées lues directement
+
+| ID | Sujet | Œuvre | Catégorie | Type | Chemin déclaré |
+|---|---|---|---|---|---|
+| lockne-portrait | Lockne | ds1-dc | characters | Portrait | `assets/static-20261125/lockne-portrait.png` |
+| lockne-body | Lockne | ds1-dc | characters | Silhouette | `assets/static-20261125/lockne-body.png` |
+| deadman-body | Deadman | ds1-dc | characters | Silhouette | `assets/static-20261125/deadman-body.png` |
+| amelie-body | Amelie | ds1-dc | characters | Silhouette | `assets/static-20261125/amelie-body.png` |
+| bridget-body | Bridget · lit médical | ds1-dc | characters | Lit médical | `assets/static-20261125/bridget-body.png` |
+| bt-gazer | Échoué · Gazer | ds1-dc | enemies | Présence | `assets/static-20261125/bt-gazer.png` |
+| cliff-skeleton-nethelmet | Soldat squelettique · casque à filet | ds1-dc | enemies | Soldat de Cliff | `assets/static-20261125/cliff-skeleton-nethelmet.png` |
+| mule-eastern-gray | MULE · région Est | ds1-dc | enemies | Porteur hostile | `assets/static-20261125/mule-eastern-gray.png` |
+| hematic-grenade | Grenade hématique | ds1-dc | projectiles | Grenade | `assets/static-20261125/hematic-grenade.png` |
+| ex-grenade-0 | Grenade EX n° 0 | ds1-dc | projectiles | Capsule EX | `assets/static-20261125/ex-grenade-0.png` |
+| ex-grenade-1 | Grenade EX n° 1 | ds1-dc | projectiles | Capsule EX | `assets/static-20261125/ex-grenade-1.png` |
+| ex-grenade-2 | Grenade EX n° 2 | ds1-dc | projectiles | Capsule EX | `assets/static-20261125/ex-grenade-2.png` |
+| south-knot-ruins-panorama | Ruines de South Knot | ds1-dc | stages | Pluie temporelle | `assets/static-20261125/south-knot-ruins-panorama.png` |
+| timefall-farm-panorama | Ferme sous la pluie temporelle | ds1-dc | stages | Région centrale | `assets/static-20261125/timefall-farm-panorama.png` |
+| mountain-knot-city-panorama | Approche de Mountain Knot | ds1-dc | stages | Hautes terres | `assets/static-20261125/mountain-knot-city-panorama.png` |
+| sam-ds2-drawbridge-portrait | Sam Porter Bridges | ds2 | characters | Portrait | `assets/static-universe-20261125/sam-ds2-drawbridge-portrait.png` |
+| fragile-ds2-portrait | Fragile | ds2 | characters | Portrait adapté | `assets/static-universe-20261125/fragile-ds2-portrait.png` |
+| higgs-ds2-portrait | Higgs | ds2 | characters | Portrait | `assets/static-universe-20261125/higgs-ds2-portrait.png` |
+| dollman-ds2-body | Dollman | ds2 | characters | Silhouette | `assets/static-universe-20261125/dollman-ds2-body.png` |
+| tomorrow-ds2-portrait | Tomorrow | ds2 | characters | Portrait | `assets/static-universe-20261125/tomorrow-ds2-portrait.png` |
+| rainy-ds2-portrait | Rainy | ds2 | characters | Portrait | `assets/static-universe-20261125/rainy-ds2-portrait.png` |
+| tarman-ds2-portrait | Tarman | ds2 | characters | Portrait | `assets/static-universe-20261125/tarman-ds2-portrait.png` |
+| neil-ds2-portrait | Neil | ds2 | characters | Portrait | `assets/static-universe-20261125/neil-ds2-portrait.png` |
+| red-samurai-ds2-body | Red Samurai | ds2 | enemies | Silhouette adaptée | `assets/static-universe-20261125/red-samurai-ds2-body.png` |
+| chiral-cat-ds2-body | Chat chiral | ds2 | props | Compagnon | `assets/static-universe-20261125/chiral-cat-ds2-body.png` |
+| higgs-ds2-guitar | Guitare de Higgs | ds2 | props | Arme-instrument | `assets/static-universe-20261125/higgs-ds2-guitar.png` |
+| magellan-ds2-panorama | DHV Magellan | ds2 | stages | Panorama | `assets/static-universe-20261125/magellan-ds2-panorama.png` |
+| plate-gate-ds2-panorama | Plate Gate | ds2 | stages | Panorama adapté | `assets/static-universe-20261125/plate-gate-ds2-panorama.png` |
+| sandstorm-ds2-panorama | Front de sable | ds2 | stages | Panorama adapté | `assets/static-universe-20261125/sandstorm-ds2-panorama.png` |
+| lucy-ds2 | Lucy | ds2 | characters | Portrait | `assets/static-completion-20261125/lucy-ds2.png` |
+| doctor-ds2 | Doctor | ds2 | characters | Portrait | `assets/static-completion-20261125/doctor-ds2.png` |
+| heartman-ds2 | Heartman · DS2 | ds2 | characters | Portrait | `assets/static-completion-20261125/heartman-ds2.png` |
+| the-president-ds2 | The President | ds2 | characters | Portrait | `assets/static-completion-20261125/the-president-ds2.png` |
+| tomorrow-white-dress-ds2 | Tomorrow · robe blanche | ds2 | costumes | Variante en portrait | `assets/static-completion-20261125/tomorrow-white-dress-ds2.png` |
+| sam-grey-promo-ds2 | Sam · cheveux gris | ds2 | costumes | Variante en portrait | `assets/static-completion-20261125/sam-grey-promo-ds2.png` |
+| fragile-early-outfit-ds2 | Fragile · première tenue | ds2 | costumes | Variante en portrait | `assets/static-completion-20261125/fragile-early-outfit-ds2.png` |
+| dhv-magellan-isolated-ds2 | DHV Magellan | ds2 | vehicles | Véhicule isolé | `assets/static-completion-20261125/dhv-magellan-isolated-ds2.png` |
+| tri-cruiser-ds2 | Tri-Cruiser | ds2 | vehicles | Véhicule isolé | `assets/static-completion-20261125/tri-cruiser-ds2.png` |
+| truck-ds2 | Camion tout-terrain · DS2 | ds2 | vehicles | Véhicule isolé | `assets/static-completion-20261125/truck-ds2.png` |
+| coffin-board-ds2 | Coffin board | ds2 | props | Équipement isolé | `assets/static-completion-20261125/coffin-board-ds2.png` |
+| cargo-capsule-ds2 | Capsule de fret déployée | ds2 | props | Module isolé | `assets/static-completion-20261125/cargo-capsule-ds2.png` |
+| maser-handgun-ds2 | Maser Handgun | ds2 | props | Arme isolée | `assets/static-completion-20261125/maser-handgun-ds2.png` |
+| dunes-ds2-panorama | Dunes sous le vent | ds2 | stages | Panorama | `assets/static-completion-20261125/dunes-ds2-panorama.png` |
+| maser-gun-dc | Maser Gun | ds1-dc | props | Arme électrique | `assets/static-domains-20261125/maser-gun-dc.png` |
+| cargo-catapult-dc | Catapulte de fret | ds1-dc | props | Structure de livraison | `assets/static-domains-20261125/cargo-catapult-dc.png` |
+| roadster-dc | Roadster | ds1-dc | vehicles | Véhicule | `assets/static-domains-20261125/roadster-dc.png` |
+| buddy-bot-dc | Buddy Bot | ds1-dc | props | Robot porteur | `assets/static-domains-20261125/buddy-bot-dc.png` |
+| jump-ramp-dc | Rampe de saut | ds1-dc | props | Structure de livraison | `assets/static-domains-20261125/jump-ramp-dc.png` |
+| chiral-bridge-dc | Pont chiral | ds1-dc | props | Structure de traversée | `assets/static-domains-20261125/chiral-bridge-dc.png` |
+| firing-range-dc-panorama | Stand de tir | ds1-dc | stages | Panorama | `assets/static-domains-20261125/firing-range-dc-panorama.png` |
+| monorail-yamato-ds2 | Wagon de monorail · Yamato | ds2 | vehicles | Module de fret | `assets/static-domains-20261125/monorail-yamato-ds2.png` |
+| terminal-hangar-panorama | Centre de distribution · hangar | project-simulation | stages | Panorama | `assets/static-domains-20261125/terminal-hangar-panorama.png` |
+| pizza-chef-ds2 | Le Pizza Chef | ds2 | characters | Portrait | `assets/static-extension-20261125/pizza-chef-ds2.png` |
+| sam-cyberpunk-dc | Sam · variante Cyberpunk | ds1-dc | costumes | Variante en portrait | `assets/static-extension-20261125/sam-cyberpunk-dc.png` |
+| gravity-gloves-half-life-dc | Gant gravitationnel · Half-Life | ds1-dc | props | Équipement | `assets/static-extension-20261125/gravity-gloves-half-life-dc.png` |
+| reverse-trike-cyberpunk-dc | Reverse Trike · Cyberpunk | ds1-dc | vehicles | Véhicule | `assets/static-extension-20261125/reverse-trike-cyberpunk-dc.png` |
+| lambda-truck-half-life-dc | Camion Lambda · Half-Life | ds1-dc | vehicles | Véhicule | `assets/static-extension-20261125/lambda-truck-half-life-dc.png` |
+| reverse-trike-ds1 | Reverse Trike | ds1-dc | vehicles | Véhicule | `assets/static-extension-20261125/reverse-trike-ds1.png` |
+| mule-sensor-pole-ds1 | Borne de détection MULE | ds1-dc | props | Structure | `assets/static-extension-20261125/mule-sensor-pole-ds1.png` |
+| atlas-trauma-hologram-dc | Atlas Trauma Team · hologramme | ds1-dc | vehicles | Hologramme décoratif | `assets/static-extension-20261125/atlas-trauma-hologram-dc.png` |
+| sam-ludens-silver-ds1 | Sam · lunettes Ludens argentées | ds1-dc | costumes | Variante en portrait | `assets/static-extension-20261125/sam-ludens-silver-ds1.png` |
+| speed-skeleton-silver-ds1 | Squelette de vitesse argenté | ds1-dc | props | Équipement | `assets/static-extension-20261125/speed-skeleton-silver-ds1.png` |
+| armour-plate-silver-ds1 | Plaque d’armure argentée | ds1-dc | props | Équipement | `assets/static-extension-20261125/armour-plate-silver-ds1.png` |
+| night-viaduct-ds2-panorama | Viaduc nocturne · DS2 | ds2 | stages | Panorama | `assets/static-extension-20261125/night-viaduct-ds2-panorama.png` |
+| red-ravine-ds2-panorama | Ravin rouge · vision DS2 | ds2 | stages | Panorama | `assets/static-extension-20261125/red-ravine-ds2-panorama.png` |
+| maser-handgun-ds2-discharge | Décharge du Maser Handgun | ds2 | projectiles | Effet fixe de référence | `assets/fidelity-20261127/static/maser-handgun-ds2-discharge.png` |
+
+## Extension originale — index nominal extrait de la bible
+
+| Domaine | Sujet | État |
+|---|---|---|
+| 4. Les dix spécialistes | Maëlle « Balise » Rocher | Jouable déclaré |
+| 4. Les dix spécialistes | Jonas « Lest » Vale | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Inès « Suture » Sorel | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Elias « Relais » Reed | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Naya « Isobare » Quill | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Oren « Contrevoie » Pike | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Alma « Vigie » Voss | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Tariq « Écluse » Moss | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Jun « Sillage » Akiyama | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 4. Les dix spécialistes | Célia « Archive » Ward | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 5. Lieux | La Digue aval | Arène statique déclarée |
+| 5. Lieux | Le Quai des refuges | Arène statique déclarée |
+| 5. Lieux | Le Dépôt des amarres | Arène statique déclarée |
+| 5. Lieux | Le Bassin muet | Arène statique déclarée |
+| 5. Lieux | Le Phare couché | Arène statique déclarée |
+| 5. Lieux | La Serre de veille | Arène statique déclarée |
+| 5. Lieux | La Station de captage | Arène statique déclarée |
+| 5. Lieux | Le Viaduc de l’Ourlet | Arène statique déclarée |
+| 5. Lieux | Le Relais des vents | Arène statique déclarée |
+| 5. Lieux | La Pente des cairns | Arène statique déclarée |
+| 5. Lieux | Le Triage noyé | Arène statique déclarée |
+| 5. Lieux | La Gare suspendue | Arène statique déclarée |
+| 5. Lieux | L’Atelier du réservoir | Arène statique déclarée |
+| 5. Lieux | L’Écluse noire | Arène statique déclarée |
+| 5. Lieux | Les Archives de béton | Arène statique déclarée |
+| 5. Lieux | Le Col de Contrevent | Arène statique déclarée |
+| 5. Lieux | Le Plateau des aiguilles | Arène statique déclarée |
+| 5. Lieux | Le Radôme ébréché | Arène statique déclarée |
+| 5. Lieux | La Terrasse des veilleurs | Arène statique déclarée |
+| 5. Lieux | Le Seuil de la marée | Arène statique déclarée |
+| 6. Les vingt ennemis | Guetteur de cargaison | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Lieur de quai | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Porteur-bélier | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Courrier leurre | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Vigile isolant | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Lanceur de filet | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Poseur de capteurs | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Racleur de dépôt | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Arbitre de convoi | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Mécanicien fermeur | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Patrouilleur à chenilles | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Drone cordier | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Chariot verrou | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Borne traqueuse | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Échoué à l’ancre | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Échoué rampant | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Échoué de dérive | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Empreinte de relève | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Échoué du promontoire | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 6. Les vingt ennemis | Échoué enserreur | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Consignateur — Le péage des cargaisons | Jouable déclaré |
+| 7. Les vingt rencontres majeures | La Remorque du ressac — Le convoi bloqué | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Veilleur des balises — La balise sans voix | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Treuil d’amarre — Ce qui retient | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Cétacé de rive — La route submergée | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | La Gardienne de la serre — La serre fermée | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Collecteur noir — La réserve contaminée | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | La Grue verrou — Le pont sans accès | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Contremaître du pont — Le tarif du passage | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Cerf de brume — Entre les cairns | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Chef de triage — Les reçus sans adresse | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | La Rame sans conducteur — Le retour perpétuel | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Porteur sans retour — Le poids sans destinataire | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Mécanisme de l’écluse — La vanne unique | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | L’Archiviste fermée — La voix confisquée | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | L’Alpiniste du seuil — Le col réservé | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | L’Araignée des haubans — Les haubans du plateau | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Radôme errant — L’observation qui poursuit | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Léviathan de faille — Ce qui remonte | Fiche et base fixe déclarées ; gameplay dédié restant |
+| 7. Les vingt rencontres majeures | Le Dernier Amarré — Laisser partir | Fiche et base fixe déclarées ; gameplay dédié restant |
+
+## File de rapprochement canonique et transversal
+
+Chaque ligne est un candidat à vérifier contre les œuvres, les sources et tous les catalogues du dépôt ; les correspondances déjà connues doivent être reliées et non recréées. Les appellations et variantes demandent validation.
+
+### DS1 personnages secondaires
+
+| Sujet | État du rapprochement |
+|---|---|
+| Igor Frank | À rapprocher / confirmer |
+| Viktor Frank | À rapprocher / confirmer |
+| Lucy | À rapprocher / confirmer |
+| Lou / BB-28 | À rapprocher / confirmer |
+| Peter Englert (alias à relier) | À rapprocher / confirmer |
+| William Lake | À rapprocher / confirmer |
+| Benjamin Hancock | À rapprocher / confirmer |
+| Thomas Southerland | À rapprocher / confirmer |
+| Aaron Hill | À rapprocher / confirmer |
+| Alex Weatherstone | À rapprocher / confirmer |
+| Charles Khan | À rapprocher / confirmer |
+| Philip North | À rapprocher / confirmer |
+| Owen Southwick | À rapprocher / confirmer |
+| Jake Wind | À rapprocher / confirmer |
+| Nick Easton | À rapprocher / confirmer |
+| George Baton | À rapprocher / confirmer |
+| Distribution Center staff | À rapprocher / confirmer |
+| Porteurs indépendants | À rapprocher / confirmer |
+
+### DS1 installations
+
+| Sujet | État du rapprochement |
+|---|---|
+| Capital Knot City | À rapprocher / confirmer |
+| Waystation West of Capital Knot City | À rapprocher / confirmer |
+| Distribution Center West of Capital Knot City | À rapprocher / confirmer |
+| Wind Farm | À rapprocher / confirmer |
+| Ludens Fan | À rapprocher / confirmer |
+| Musician | À rapprocher / confirmer |
+| Port Knot City | À rapprocher / confirmer |
+| Lake Knot City | À rapprocher / confirmer |
+| Engineer | À rapprocher / confirmer |
+| Elder | À rapprocher / confirmer |
+| Craftsman | À rapprocher / confirmer |
+| Distribution Center South of Lake Knot City | À rapprocher / confirmer |
+| Collector | À rapprocher / confirmer |
+| Film Director | À rapprocher / confirmer |
+| Junk Dealer | À rapprocher / confirmer |
+| Chiral Artist's Studio | À rapprocher / confirmer |
+| Weather Station | À rapprocher / confirmer |
+| Timefall Farm | À rapprocher / confirmer |
+| South Knot City | À rapprocher / confirmer |
+| Cosplayer | À rapprocher / confirmer |
+| Waystation North of Mountain Knot City | À rapprocher / confirmer |
+| Distribution Center North of Mountain Knot City | À rapprocher / confirmer |
+| Mountain Knot City | À rapprocher / confirmer |
+| Doctor | À rapprocher / confirmer |
+| Mountaineer | À rapprocher / confirmer |
+| Spiritualist | À rapprocher / confirmer |
+| First Prepper | À rapprocher / confirmer |
+| Roboticist | À rapprocher / confirmer |
+| Photographer | À rapprocher / confirmer |
+| Novelist's Son | À rapprocher / confirmer |
+| Veteran Porter | À rapprocher / confirmer |
+| Paleontologist | À rapprocher / confirmer |
+| Geologist | À rapprocher / confirmer |
+| Evo-devo Biologist | À rapprocher / confirmer |
+| Heartman's Lab | À rapprocher / confirmer |
+| Edge Knot City | À rapprocher / confirmer |
+| Chiral Relay | À rapprocher / confirmer |
+| Incinerators | À rapprocher / confirmer |
+| Ruined Shelter | À rapprocher / confirmer |
+| Ruined Factory DC | À rapprocher / confirmer |
+| Racetrack DC | À rapprocher / confirmer |
+
+### DS1 ennemis et rencontres
+
+| Sujet | État du rapprochement |
+|---|---|
+| MULE variantes | À rapprocher / confirmer |
+| Terroristes | À rapprocher / confirmer |
+| Gazers | À rapprocher / confirmer |
+| Hunters | À rapprocher / confirmer |
+| Catcher lion | À rapprocher / confirmer |
+| Catcher dauphin | À rapprocher / confirmer |
+| Catcher baleine | À rapprocher / confirmer |
+| Catcher géant | À rapprocher / confirmer |
+| BT méduses | À rapprocher / confirmer |
+| BT dorés | À rapprocher / confirmer |
+| Soldats de Cliff WWI | À rapprocher / confirmer |
+| Soldats de Cliff WWII | À rapprocher / confirmer |
+| Soldats de Cliff Vietnam | À rapprocher / confirmer |
+| Higgs boss | À rapprocher / confirmer |
+| Higgs duel | À rapprocher / confirmer |
+| Camion MULE | À rapprocher / confirmer |
+| Convoi MULE | À rapprocher / confirmer |
+
+### DS2 personnages et factions
+
+| Sujet | État du rapprochement |
+|---|---|
+| Sam DS2 | À rapprocher / confirmer |
+| Fragile DS2 | À rapprocher / confirmer |
+| Higgs DS2 | À rapprocher / confirmer |
+| Tomorrow | À rapprocher / confirmer |
+| Rainy | À rapprocher / confirmer |
+| Tarman | À rapprocher / confirmer |
+| Dollman | À rapprocher / confirmer |
+| Neil | À rapprocher / confirmer |
+| Lucy | À rapprocher / confirmer |
+| Doctor | À rapprocher / confirmer |
+| Heartman DS2 | À rapprocher / confirmer |
+| The President | À rapprocher / confirmer |
+| Pizza Chef | À rapprocher / confirmer |
+| Red Samurai | À rapprocher / confirmer |
+| Chat chiral | À rapprocher / confirmer |
+| Lou | À rapprocher / confirmer |
+| Charlie | À rapprocher / confirmer |
+| Drawbridge | À rapprocher / confirmer |
+| APAS | À rapprocher / confirmer |
+| Bandits | À rapprocher / confirmer |
+| Brigands | À rapprocher / confirmer |
+| Ghost Mechs | À rapprocher / confirmer |
+
+### DS2 lieux à rapprocher
+
+| Sujet | État du rapprochement |
+|---|---|
+| Mexique | À rapprocher / confirmer |
+| Australie | À rapprocher / confirmer |
+| DHV Magellan extérieur | À rapprocher / confirmer |
+| DHV Magellan intérieur | À rapprocher / confirmer |
+| Plate Gate | À rapprocher / confirmer |
+| Dunes | À rapprocher / confirmer |
+| Viaduc nocturne | À rapprocher / confirmer |
+| Ravin rouge | À rapprocher / confirmer |
+| Tempête de sable | À rapprocher / confirmer |
+| Grèves de Neil | À rapprocher / confirmer |
+| Monorail | À rapprocher / confirmer |
+| Tar Lake | À rapprocher / confirmer |
+| Toutes installations et preppers à relever individuellement | À rapprocher / confirmer |
+
+### Armes et projectiles candidats
+
+| Sujet | État du rapprochement |
+|---|---|
+| Handgun | À rapprocher / confirmer |
+| Anti-BT Handgun | À rapprocher / confirmer |
+| Assault Rifle | À rapprocher / confirmer |
+| Non-lethal Assault Rifle | À rapprocher / confirmer |
+| Shotgun | À rapprocher / confirmer |
+| Riot Shotgun | À rapprocher / confirmer |
+| Bola Gun | À rapprocher / confirmer |
+| Sticky Gun | À rapprocher / confirmer |
+| Grenade Launcher | À rapprocher / confirmer |
+| Multi-Rocket Launcher | À rapprocher / confirmer |
+| Quadruple Rocket Launcher | À rapprocher / confirmer |
+| Hematic Grenade | À rapprocher / confirmer |
+| EX 0 | À rapprocher / confirmer |
+| EX 1 | À rapprocher / confirmer |
+| EX 2 | À rapprocher / confirmer |
+| Smoke Grenade | À rapprocher / confirmer |
+| Stun Bomb | À rapprocher / confirmer |
+| Remote Stun Bomb | À rapprocher / confirmer |
+| Maser Gun DC | À rapprocher / confirmer |
+| Maser Handgun DS2 | À rapprocher / confirmer |
+| MP Handgun | À rapprocher / confirmer |
+| MP Assault Rifle | À rapprocher / confirmer |
+| MP Shotgun | À rapprocher / confirmer |
+| MP Machine Gun | À rapprocher / confirmer |
+| Battle Guitar | À rapprocher / confirmer |
+| Blood Boomerang | À rapprocher / confirmer |
+| Tar Cannon | À rapprocher / confirmer |
+| Chiral Shock Cannon | À rapprocher / confirmer |
+| Ghost Blade | À rapprocher / confirmer |
+| Floating Sentry Gun | À rapprocher / confirmer |
+| Dog Mine | À rapprocher / confirmer |
+
+### Véhicules et constructions candidats
+
+| Sujet | État du rapprochement |
+|---|---|
+| Reverse Trike | À rapprocher / confirmer |
+| Reverse Trike Long Range | À rapprocher / confirmer |
+| Reverse Trike Defensive | À rapprocher / confirmer |
+| Reverse Trike Transporter | À rapprocher / confirmer |
+| Bridges Truck | À rapprocher / confirmer |
+| Truck Long Range | À rapprocher / confirmer |
+| Truck Defensive | À rapprocher / confirmer |
+| Roadster | À rapprocher / confirmer |
+| Buddy Bot | À rapprocher / confirmer |
+| Tri-Cruiser | À rapprocher / confirmer |
+| Pickup Off-Roader | À rapprocher / confirmer |
+| Coffin Board | À rapprocher / confirmer |
+| DHV Magellan | À rapprocher / confirmer |
+| Monorail Yamato | À rapprocher / confirmer |
+| Cargo Catapult | À rapprocher / confirmer |
+| Jump Ramp | À rapprocher / confirmer |
+| Chiral Bridge | À rapprocher / confirmer |
+| PCC | À rapprocher / confirmer |
+| Postbox | À rapprocher / confirmer |
+| Watchtower | À rapprocher / confirmer |
+| Generator | À rapprocher / confirmer |
+| Timefall Shelter | À rapprocher / confirmer |
+| Safe House | À rapprocher / confirmer |
+| Zip-line | À rapprocher / confirmer |
+| Bridge | À rapprocher / confirmer |
+| Road | À rapprocher / confirmer |
+| Ladder | À rapprocher / confirmer |
+| Climbing Anchor | À rapprocher / confirmer |
+| Floating Carrier | À rapprocher / confirmer |
+| Power Skeleton | À rapprocher / confirmer |
+| Speed Skeleton | À rapprocher / confirmer |
+| All-terrain Skeleton | À rapprocher / confirmer |
+| Odradek | À rapprocher / confirmer |
+| BB pod | À rapprocher / confirmer |
+
+### Autres domaines
+
+| Sujet | État du rapprochement |
+|---|---|
+| Costumes par scène | À rapprocher / confirmer |
+| Masques | À rapprocher / confirmer |
+| Lunettes | À rapprocher / confirmer |
+| Coiffures | À rapprocher / confirmer |
+| Accessoires | À rapprocher / confirmer |
+| Pièces modulaires | À rapprocher / confirmer |
+| Cargaisons | À rapprocher / confirmer |
+| Conteneurs | À rapprocher / confirmer |
+| Cryptobiotes | À rapprocher / confirmer |
+| Faune | À rapprocher / confirmer |
+| Flore | À rapprocher / confirmer |
+| Ressources | À rapprocher / confirmer |
+| Hologrammes | À rapprocher / confirmer |
+| HUD | À rapprocher / confirmer |
+| Menus | À rapprocher / confirmer |
+| Cartes | À rapprocher / confirmer |
+| Logos | À rapprocher / confirmer |
+| VFX | À rapprocher / confirmer |
+| SFX | À rapprocher / confirmer |
+| Météo | À rapprocher / confirmer |
+| Timefall | À rapprocher / confirmer |
+| Goudron | À rapprocher / confirmer |
+| Voidouts | À rapprocher / confirmer |
+| Animations | À rapprocher / confirmer |
+| Movesets | À rapprocher / confirmer |
+| Finalités | À rapprocher / confirmer |
+| Taunts | À rapprocher / confirmer |
+| Duos | À rapprocher / confirmer |
+| Rivaux | À rapprocher / confirmer |
+| Intros | À rapprocher / confirmer |
+| Endings | À rapprocher / confirmer |
+| Bonus | À rapprocher / confirmer |
+| Missions | À rapprocher / confirmer |
+| Dangers | À rapprocher / confirmer |
+| Transitions | À rapprocher / confirmer |
+| Parallaxe | À rapprocher / confirmer |
+| Destructibles | À rapprocher / confirmer |
+
+### Œuvres et références
+
+| Sujet | État du rapprochement |
+|---|---|
+| DS1 | À rapprocher / confirmer |
+| Director’s Cut | À rapprocher / confirmer |
+| DS2 | À rapprocher / confirmer |
+| Romans DS1 volumes 1 et 2 | À rapprocher / confirmer |
+| Roman DS2 japonais | À rapprocher / confirmer |
+| Roman DS2 anglais volumes 1 et 2 | À rapprocher / confirmer |
+| Isolations | À rapprocher / confirmer |
+| Mosquito | À rapprocher / confirmer |
+| Film A24 | À rapprocher / confirmer |
+| Artbooks DS1 et DS2 | À rapprocher / confirmer |
+| Half-Life crossover | À rapprocher / confirmer |
+| Cyberpunk crossover | À rapprocher / confirmer |
+| Connecting Worlds | À rapprocher / confirmer |
+| Bandes originales | À rapprocher / confirmer |
+
+## Critères de clôture
+
+ID stable, œuvre/version/scène, rôle, source, chemin asset, état fiche/statique/animation/intégration/jouabilité/QA 1:1, dépendances, priorité. Séparer variantes de costumes, identités et alias. Contrôler les trois branches checkpoint, la campagne et les manifestes, puis chaque fichier. Les œuvres annoncées et les romans non lus ne sont pas déclarés exhaustifs.
