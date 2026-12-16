@@ -1368,3 +1368,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 33 — manquants canoniques prioritaires
 
 [MANQUANTS_CANONIQUES_PRIORITAIRES.md](MANQUANTS_CANONIQUES_PRIORITAIRES.md) consolide 15 sujets documentés par les rapports de production de main, en séparant absences, corrections, réserves et livraisons partielles. Aucun ajout au compteur général.
+
+## Passe 34 — file initiale canonique et transversale
+
+[RAPPROCHEMENT_FILE_INITIALE.md](RAPPROCHEMENT_FILE_INITIALE.md) compare 227 sujets initiaux aux chemins raster combat. Les termes génériques, œuvres et systèmes nécessitent une autre méthode de validation ; aucun ajout au compteur documentaire.
