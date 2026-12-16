@@ -1340,3 +1340,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 26 — comparaison des branches
 
 [AUDIT_BRANCHES.md](AUDIT_BRANCHES.md) compare les arbres des cinq branches recensées par chemin et SHA. Les écarts ne prouvent pas une avance fonctionnelle. Aucune fusion automatique ; la PR 12 était la seule ouverte lors du contrôle.
+
+## Passe 27 — ascendance des checkpoints
+
+[AUDIT_ASCENDANCE.md](AUDIT_ASCENDANCE.md) documente la comparaison Git des trois checkpoints avec main, en distinguant commits exclusifs et différences historiques. Aucun merge ni suppression.
