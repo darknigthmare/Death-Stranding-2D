@@ -1352,3 +1352,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 29 — écarts textuels boss et réseau
 
 [AUDIT_ECARTS_BOSS_RESEAU.md](AUDIT_ECARTS_BOSS_RESEAU.md) compare huit fichiers historiques par ensembles de lignes ; aucune équivalence fonctionnelle présumée.
+
+## Passe 30 — écarts documentaires historiques
+
+[AUDIT_ECARTS_DOCUMENTATION.md](AUDIT_ECARTS_DOCUMENTATION.md) compare cinq fichiers de documentation et recherche ; les différences ne prouvent pas une perte d'exigences.
