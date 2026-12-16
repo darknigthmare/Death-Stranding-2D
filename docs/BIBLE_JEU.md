@@ -62,3 +62,9 @@ Pour une prochaine évolution, partir du périmètre concerné, comparer la cibl
 - Les liens de navigation ci-dessus correspondent aux chemins du dépôt.
 - Aucun test de gameplay, nouveau média ou déploiement n’est déclaré réalisé par cette mise à jour documentaire.
 
+
+## Audit de couverture
+
+- [Index de la campagne principale](bible/INDEX_COUVERTURE_CAMPAGNE.md)
+- [Inventaire des ressources campagne](combat/INVENTAIRE_CAMPAGNE.md)
+- [Inventaire franchise et combat](combat/INVENTAIRE_EXHAUSTIF.md)
