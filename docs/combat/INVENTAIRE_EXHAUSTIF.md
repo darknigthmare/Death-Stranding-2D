@@ -1300,3 +1300,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 16 — rapprochement nominatif
 
 [RAPPROCHEMENT_PERSONNAGES.md](RAPPROCHEMENT_PERSONNAGES.md) recense les chemins candidats pour 24 identités et équipements dans les 587 rasters combat. Strider et Machine Gun ne donnent aucun résultat nominatif, ce qui corrobore les lacunes déclarées dans README sans démontrer une absence sous un autre nom. Les nombres incluent sources, accessoires et illustrations ; ne pas assimiler aux poses uniques. Aucun nouveau sujet ajouté au compteur.
+
+## Passe 17 — rapprochement équipements et bestiaire
+
+[RAPPROCHEMENT_EQUIPEMENTS.md](RAPPROCHEMENT_EQUIPEMENTS.md) : 293 lignes DS1-EQP, BST et TRN comparées aux chemins raster combat de main, 33 correspondances nominatives, 260 non rapprochées. Recherche stricte conservant les niveaux et variantes ; les traductions, synonymes et atlas nécessitent une seconde passe. Aucun statut absent déduit automatiquement. Les 57 entrées armes DS2 ne font pas partie de cette passe. Aucun ajout au compteur documentaire.
