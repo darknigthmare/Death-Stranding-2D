@@ -383,3 +383,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Moteur embarqué
 
 [AUDIT_MOTEUR_CAMPAGNE.md](AUDIT_MOTEUR_CAMPAGNE.md) recense 163 appels room, 376 noms de fonctions C et 16/160 concordances de titre avec l'atlas. Lecture lexicale, non preuve d'exécution.
+
+## Atlas technique
+
+[ATLAS_TECHNIQUE_MOTEUR.md](ATLAS_TECHNIQUE_MOTEUR.md) extrait 83 salles avec coordonnées, groupe et largeur ; 22 groupes moteur. Contrôle statique.
