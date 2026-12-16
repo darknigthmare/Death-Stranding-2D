@@ -1,33 +1,10 @@
 # Atlas technique des salles du moteur
 
-Extraction des deux signatures littérales de room dans JOUER.html. Les coordonnées sont celles du code, pas des coordonnées géographiques. Le champ biome est une étiquette moteur, pas nécessairement une région historique. Largeur déclarée, pas distance réelle. Aucun test de parcours.
+Extraction élargie des signatures littérales de room dans JOUER.html. Coordonnées internes, non géographiques. Les champs omis dans un appel ne sont pas inventés : ils peuvent être définis par le constructeur local. Aucun test runtime.
 
-| Groupe moteur | Nombre |
-|---|---:|
-| coast | 3 |
-| ravine | 2 |
-| interior | 2 |
-| cave | 3 |
-| bt | 2 |
-| waterfall | 1 |
-| industrial | 3 |
-| camp | 1 |
-| terminal | 1 |
-| highland | 2 |
-| forest | 5 |
-| forestWorks | 2 |
-| canopy | 5 |
-| industry | 6 |
-| valley | 1 |
-| plains | 3 |
-| observatory | 5 |
-| horizon | 4 |
-| city | 3 |
-| ds2_magellan | 10 |
-| ds2_mexico | 8 |
-| ds2_australia | 11 |
+Appels recensés : 163. Coordonnées extraites : 163. Largeurs explicites : 83. Appels non rapprochés : 0.
 
-| ID | Titre | X | Y | Groupe | Type explicite | Largeur |
+| ID | Titre | X | Y | Groupe explicite | Type explicite | Largeur explicite |
 |---|---|---:|---:|---|---|---:|
 | arrival | Arrivée BRIDGES | 0 | 0 | coast | — | 2100 |
 | ramp | Rampe littorale | 1 | 0 | coast | — | 2400 |
@@ -61,6 +38,86 @@ Extraction des deux signatures littérales de room dans JOUER.html. Les coordonn
 | f_aqueduct | L’aqueduc noir | 17 | 1 | bt | — | 2400 |
 | f_archive | Les archives souterraines | 18 | 1 | interior | — | 2200 |
 | f_power | Le transformateur des profondeurs | 19 | 1 | industrial | — | 2200 |
+| p_entry | La route des ballots | 21 | 0 | plains | — | — |
+| p_farm | La ferme des derniers porteurs | 22 | 0 | plains | — | — |
+| p_fields | Les champs sous surveillance | 23 | 0 | plains | — | — |
+| p_gate | La barrière du corridor | 24 | 0 | plainsWorks | — | — |
+| p_west | Le poste de tri occupé | 25 | 0 | plainsWorks | — | — |
+| p_yard | La cour du fret confisqué | 26 | 0 | plainsWorks | — | — |
+| p_east | Les sillons du retour | 27 | 0 | plains | — | — |
+| p_relay | Le relais des porteurs libres | 28 | 0 | plainsWorks | — | — |
+| p_ridge | Le sentier des guetteurs | 22 | -1 | plainsHigh | — | — |
+| p_watch | Le belvédère des antennes | 23 | -1 | plainsHigh | — | — |
+| p_silo | Les silos sans récolte | 24 | -1 | plainsHigh | — | — |
+| p_roof | Les toits du poste de tri | 25 | -1 | plainsHigh | — | — |
+| p_drain | Le fossé couvert | 23 | 1 | cave | — | — |
+| p_culvert | Le collecteur des silos | 24 | 1 | industrial | — | — |
+| p_vault | La réserve sous le camp | 25 | 1 | interior | — | — |
+| p_machine | La salle des treuils | 26 | 1 | industrial | — | — |
+| i_entry | Les voies ferrées mortes | 29 | 0 | — | — | — |
+| i_hub | L’Atelier froid | 30 | 0 | — | — | — |
+| i_yard | La cour des transformateurs | 31 | 0 | — | — | — |
+| i_bridge | La travée ferroviaire rompue | 32 | 0 | — | — | — |
+| i_sort | La grande halle de tri | 33 | 0 | — | — | — |
+| i_depot | Le dépôt sous pression | 34 | 0 | — | — | — |
+| i_dock | Le quai des colis sans réponse | 35 | 0 | — | — | — |
+| i_relay | Le phare logistique | 36 | 0 | — | — | — |
+| i_stair | Les coursives de la halle | 30 | -1 | — | — | — |
+| i_roof | Les verrières et la réserve | 31 | -1 | — | — | — |
+| i_crane | La galerie du pont roulant | 32 | -1 | — | — | — |
+| i_control | La cabine au-dessus du tri | 33 | -1 | — | — | — |
+| i_drain | La conduite sous l’atelier | 31 | 1 | — | — | — |
+| i_cable | Le chemin des câbles | 32 | 1 | — | — | — |
+| i_power | La sous-station des deux circuits | 33 | 1 | — | — | — |
+| i_vault | La réserve à livrer | 34 | 1 | — | — | — |
+| m_entry | Le dernier rail sous la neige | 37 | 0 | — | — | — |
+| m_base | Le refuge du premier col | 38 | 0 | — | — | — |
+| m_ascent | La pente des cairns | 39 | 0 | — | — | — |
+| m_gate | La galerie obstruée | 40 | 0 | — | — | — |
+| m_shelter | Le refuge des traversées | 41 | 0 | — | — | — |
+| m_cross | La traversée des vents | 42 | 0 | — | — | — |
+| m_station | La cabane des lignes de vie | 43 | 0 | — | — | — |
+| m_relay | Le relais au-dessus des nuages | 44 | 0 | — | — | — |
+| m_scree | Les lacets sous le givre | 39 | -1 | — | — | — |
+| m_ridge | La crête du premier anémomètre | 40 | -1 | — | — | — |
+| m_pass | Le col des passerelles | 41 | -1 | — | — | — |
+| m_lookout | La vigie des changements | 42 | -1 | — | — | — |
+| m_drain | La conduite sous le manteau blanc | 39 | 1 | — | — | — |
+| m_gallery | Le treuil de déneigement | 40 | 1 | — | — | — |
+| m_power | Le palier sous le refuge | 41 | 1 | — | — | — |
+| m_vault | La réserve où quelqu’un attend | 42 | 1 | — | — | — |
+| u_entry | Les avenues interrompues | 45 | 0 | — | — | — |
+| u_square | La clinique de la place basse | 46 | 0 | — | — | — |
+| u_parking | Le parking des détours | 47 | 0 | — | — | — |
+| u_atrium | Tour A · le hall habité | 48 | 0 | — | — | — |
+| u_tram | Les quais du tramway | 49 | 0 | — | — | — |
+| u_market | Le marché des fenêtres allumées | 50 | 0 | — | — | — |
+| u_yard | La cour des anciennes ambulances | 51 | 0 | — | — | — |
+| u_relay | Le central au bord du cratère | 52 | 0 | — | — | — |
+| u_stair | L’escalier de secours extérieur | 47 | -1 | — | — | — |
+| u_residences | Tour A · les logements du niveau 1 | 48 | -1 | — | — | — |
+| u_reserves | Tour A · les réserves du niveau 2 | 48 | -2 | — | — | — |
+| u_roofs | Le jardin des toitures | 49 | -1 | — | — | — |
+| u_pump | Le poste d’assèchement | 47 | 1 | — | — | — |
+| u_substation | La sous-station de la tour | 48 | 1 | — | — | — |
+| u_metro | Le quai sous la place | 49 | 1 | — | — | — |
+| u_store | La réserve médicale du métro | 50 | 1 | — | — | — |
+| l_entry | La route des eaux immobiles | 53 | 0 | — | — | — |
+| l_harbor | La capitainerie des absents | 54 | 0 | — | — | — |
+| l_west | L’appontement de la rive ouest | 55 | 0 | — | — | — |
+| l_wreck | Le pont du cargo immobilisé | 56 | 0 | — | — | — |
+| l_breakwater | Le quai des chaînes tendues | 57 | 0 | — | — | — |
+| l_island | L’îlot des lampes basses | 58 | 0 | — | — | — |
+| l_cove | La berge des remontées noires | 59 | 0 | — | — | — |
+| l_relay | Le phare des arrivées comptées | 60 | 0 | — | — | — |
+| l_mast | Le mât de lecture des eaux | 55 | -1 | — | — | — |
+| l_deck | La passerelle du cargo | 56 | -1 | — | — | — |
+| l_crane | Les haubans du quai central | 57 | -1 | — | — | — |
+| l_signal | Le sémaphore de l’îlot | 58 | -1 | — | — | — |
+| l_pump | Les conduites de la capitainerie | 54 | 1 | — | — | — |
+| l_engine | Le treuil sous les quais | 55 | 1 | — | — | — |
+| l_hold | La cale des numéros effacés | 56 | 1 | — | — | — |
+| l_vault | La chambre étanche des registres | 57 | 1 | — | — | — |
 | dc_factory_gate | Usine en ruine · Poste de sécurité | 30 | 2 | industry | interior | 2400 |
 | dc_factory_floor | Usine en ruine · Chaîne principale | 31 | 2 | industry | interior | 3000 |
 | dc_factory_vault | Usine en ruine · Archive scellée | 32 | 2 | industry | interior | 2300 |
@@ -113,4 +170,8 @@ Extraction des deux signatures littérales de room dans JOUER.html. Les coordonn
 | v25_magellan_ecology | Laboratoire écologique du Magellan | 6 | 0 | ds2_magellan | bestiary | 3500 |
 | v25_wilder_night | To the Wilder · expédition nocturne | 10 | 2 | ds2_australia | wilder | 4000 |
 
-Les groupes et coordonnées ne suffisent pas à établir une équivalence avec les 160 secteurs historiques. Les salles supplémentaires et les variantes doivent rester distinctes.
+## Appels restant à analyser
+
+
+
+Les groupes et coordonnées ne suffisent pas à établir une équivalence avec les 160 secteurs historiques. Les salles supplémentaires et variantes restent distinctes.
