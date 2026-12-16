@@ -1328,3 +1328,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 23 — catalogues gameplay
 
 [AUDIT_GAMEPLAY.md](AUDIT_GAMEPLAY.md) extrait 30 actions duel, 30 actions boss, six rencontres historiques, 28 paires relationnelles et huit miroirs. Les catalogues générés ne sont pas une nouvelle recette ; les empreintes source ne sont pas recalculées. Aucun ajout au compteur documentaire, car recouvrements.
+
+## Passe 24 — progression et modes annexes
+
+[AUDIT_PROGRESSION_MODES.md](AUDIT_PROGRESSION_MODES.md) recense neuf exercices, huit souvenirs et sept bases DS2 explicitement planifiées ; contrôle statique équipes et tournoi, risque de cohérence des restrictions de modes à tester. Pas de nouveau compteur documentaire.
