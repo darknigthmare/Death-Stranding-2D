@@ -1336,3 +1336,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 25 — commandes, réseau et campagne
 
 [AUDIT_COMMANDES_RESEAU_CAMPAGNE.md](AUDIT_COMMANDES_RESEAU_CAMPAGNE.md) recense les commandes, profils, restrictions réseau et chapitres du simulateur. Lecture statique sans recette réseau ou matérielle ; aucun ajout au compteur documentaire.
+
+## Passe 26 — comparaison des branches
+
+[AUDIT_BRANCHES.md](AUDIT_BRANCHES.md) compare les arbres des cinq branches recensées par chemin et SHA. Les écarts ne prouvent pas une avance fonctionnelle. Aucune fusion automatique ; la PR 12 était la seule ouverte lors du contrôle.
