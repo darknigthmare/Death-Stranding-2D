@@ -1324,3 +1324,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 22 — compléments originaux
 
 [BACKLOG_COMPLEMENTS_ORIGINAUX.md](BACKLOG_COMPLEMENTS_ORIGINAUX.md) extrait 77 fiches complémentaires et quatre chapitres du catalogue main, avec champs production et contrôle des liens chapitre. Pas de preuve de livraison déduite des fiches de conception. Les entrées recouvrent le registre existant ; pas de nouveau compteur global.
+
+## Passe 23 — catalogues gameplay
+
+[AUDIT_GAMEPLAY.md](AUDIT_GAMEPLAY.md) extrait 30 actions duel, 30 actions boss, six rencontres historiques, 28 paires relationnelles et huit miroirs. Les catalogues générés ne sont pas une nouvelle recette ; les empreintes source ne sont pas recalculées. Aucun ajout au compteur documentaire, car recouvrements.
