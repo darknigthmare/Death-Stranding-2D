@@ -1364,3 +1364,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 32 — costumes et accessoires
 
 [RAPPROCHEMENT_COSTUMES.md](RAPPROCHEMENT_COSTUMES.md) rapproche les 82 unités CST par alias ciblés et distingue le wardrobe déclaré des bases statiques. Aucun ajout au compteur documentaire ; les non-rapprochés ne sont pas des absences attestées.
+
+## Passe 33 — manquants canoniques prioritaires
+
+[MANQUANTS_CANONIQUES_PRIORITAIRES.md](MANQUANTS_CANONIQUES_PRIORITAIRES.md) consolide 15 sujets documentés par les rapports de production de main, en séparant absences, corrections, réserves et livraisons partielles. Aucun ajout au compteur général.
