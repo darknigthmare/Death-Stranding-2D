@@ -375,3 +375,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Centres et logistique
 
 [MATRICE_CENTRES_LOGISTIQUE.md](MATRICE_CENTRES_LOGISTIQUE.md) recense 4 centres et quatre sections de systèmes historiques. État conçu, non vérifié.
+
+## Catalogue et accès web
+
+[RAPPROCHEMENT_CATALOGUE_CAMPAGNE.md](RAPPROCHEMENT_CATALOGUE_CAMPAGNE.md) regroupe 100 entrées en 39 catégories et relève les scripts des pages racine. Aucun test runtime.
