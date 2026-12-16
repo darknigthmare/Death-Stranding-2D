@@ -1396,3 +1396,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 40 — compléments de poses et présentation
 
 [INVENTAIRE_POSES_COMPLEMENTS.md](INVENTAIRE_POSES_COMPLEMENTS.md) recense 153 chemins dans quatre familles hors fighters ; inclut des ressources non personnages, sans double comptage du total général.
+
+## Passe 41 — matrice des couches d'arènes
+
+[MATRICE_COUCHES_ARENES.md](MATRICE_COUCHES_ARENES.md) détaille les six emplacements de chaque configuration du socle (25 configurations, 144 chemins distincts, 0 références absentes). Reprise structurée des contrôles précédents, sans addition au compteur.
