@@ -1320,3 +1320,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 21 — backlog original nominatif
 
 [BACKLOG_LIGNES_DE_MAREE.md](BACKLOG_LIGNES_DE_MAREE.md) associe les 70 bases existantes à leurs tâches restantes : 68 lots fonctionnels et deux kits à contrôler. Les 100 couches de parallaxe sont incluses dans les 20 lots stage. Aucun ajout au compteur documentaire.
+
+## Passe 22 — compléments originaux
+
+[BACKLOG_COMPLEMENTS_ORIGINAUX.md](BACKLOG_COMPLEMENTS_ORIGINAUX.md) extrait 77 fiches complémentaires et quatre chapitres du catalogue main, avec champs production et contrôle des liens chapitre. Pas de preuve de livraison déduite des fiches de conception. Les entrées recouvrent le registre existant ; pas de nouveau compteur global.
