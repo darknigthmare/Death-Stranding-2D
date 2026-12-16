@@ -371,3 +371,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Équipements, ennemis et animations
 
 [MATRICE_EQUIPEMENTS_ENNEMIS_ANIMATIONS.md](MATRICE_EQUIPEMENTS_ENNEMIS_ANIMATIONS.md) extrait 6 fonctions ennemies, 32 équipements et 7 familles d'animations. Statut conçu, implémentation non vérifiée.
+
+## Centres et logistique
+
+[MATRICE_CENTRES_LOGISTIQUE.md](MATRICE_CENTRES_LOGISTIQUE.md) recense 4 centres et quatre sections de systèmes historiques. État conçu, non vérifié.
