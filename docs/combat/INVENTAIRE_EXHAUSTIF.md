@@ -1284,3 +1284,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 12 — inventaire physique des rasters
 
 [INVENTAIRE_PHYSIQUE.md](INVENTAIRE_PHYSIQUE.md) liste les 1 001 chemins raster de main avec tailles et SHA, dont 587 sous assets du combat. Arbre non tronqué : 1 758 entrées. 948 SHA raster distincts, 43 groupes de chemins partageant un SHA (53 occurrences supplémentaires). Les 66 chemins du catalogue statique existent tous. Aucun fichier supprimé ; les références et usages doivent être contrôlés avant déduplication. Les 100 images embarquées de campagne restent séparées. La présence Git ne certifie ni décodage, ni fidélité, ni jouabilité.
+
+## Passe 13 — références graphiques structurées
+
+[AUDIT_REFERENCES_ASSETS.md](AUDIT_REFERENCES_ASSETS.md) rapproche 214 références (208 chemins uniques) issues de cinq manifestes de main : extension-assets, original-kits-assets, original-bosses-assets, presentation-assets et static-assets-data. Zéro chemin absent ; 70 empreintes Git déclarées par extension-assets comparées, zéro divergence. Les chemins calculés par assets.js et boss-assets.js, le chargement effectif, le décodage et la fidélité restent à vérifier. Les 214 références recouvrent l'inventaire physique et ne sont pas ajoutées au total des sujets.
