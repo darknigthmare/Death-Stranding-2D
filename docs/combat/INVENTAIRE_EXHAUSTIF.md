@@ -1280,3 +1280,7 @@ Les totaux précédents sont des lignes documentaires avec recouvrements, pas un
 ## Passe 11 — catalogue campagne réellement lu
 
 Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits des cinq fichiers campagne/catalogue/lot-01.js à lot-05.js, 20 par lot. Les chaînes d'image embarquées sont présentes dans les sources ; aucun décodage ni test runtime effectué. L'en-tête du premier lot déclare sourceCount 87 et uniqueSources 86 : ces unités ne sont pas assimilables aux 100 IDs extraits. Rapprocher les noms et catégories de l'annexe avec les candidats existants avant de commander de nouveaux sprites. Cette passe clôt la lecture des cinq lots, pas la validation graphique.
+
+## Passe 12 — inventaire physique des rasters
+
+[INVENTAIRE_PHYSIQUE.md](INVENTAIRE_PHYSIQUE.md) liste les 1 001 chemins raster de main avec tailles et SHA, dont 587 sous assets du combat. Arbre non tronqué : 1 758 entrées. 948 SHA raster distincts, 43 groupes de chemins partageant un SHA (53 occurrences supplémentaires). Les 66 chemins du catalogue statique existent tous. Aucun fichier supprimé ; les références et usages doivent être contrôlés avant déduplication. Les 100 images embarquées de campagne restent séparées. La présence Git ne certifie ni décodage, ni fidélité, ni jouabilité.
