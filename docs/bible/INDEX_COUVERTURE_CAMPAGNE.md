@@ -367,3 +367,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Habitants et rencontres
 
 [MATRICE_HABITANTS_RENCONTRES.md](MATRICE_HABITANTS_RENCONTRES.md) extrait 24 habitants et 6 grandes rencontres ; état conçu, sans preuve de réalisation.
+
+## Équipements, ennemis et animations
+
+[MATRICE_EQUIPEMENTS_ENNEMIS_ANIMATIONS.md](MATRICE_EQUIPEMENTS_ENNEMIS_ANIMATIONS.md) extrait 6 fonctions ennemies, 32 équipements et 7 familles d'animations. Statut conçu, implémentation non vérifiée.
