@@ -1384,3 +1384,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 37 — audio
 
 [AUDIT_AUDIO.md](AUDIT_AUDIO.md) recense 21 presets d'ambiance et 8 signatures synthétiques, 0 fichier audio autonome identifié par extension. Lecture statique, aucune écoute ni recette actuelle.
+
+## Passe 38 — VFX
+
+[AUDIT_VFX.md](AUDIT_VFX.md) distingue particules, sprites, techniques et dangers du moteur. Lecture statique uniquement ; aucune validation de rendu.
