@@ -1348,3 +1348,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 28 — reprise des modifications historiques
 
 [AUDIT_REPRISE_CHECKPOINTS.md](AUDIT_REPRISE_CHECKPOINTS.md) compare chaque changement checkpoint depuis la base commune à son état dans main. Les différences restent à examiner sémantiquement ; aucune récupération automatique.
+
+## Passe 29 — écarts textuels boss et réseau
+
+[AUDIT_ECARTS_BOSS_RESEAU.md](AUDIT_ECARTS_BOSS_RESEAU.md) compare huit fichiers historiques par ensembles de lignes ; aucune équivalence fonctionnelle présumée.
