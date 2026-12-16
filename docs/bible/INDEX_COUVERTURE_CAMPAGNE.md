@@ -379,3 +379,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Catalogue et accès web
 
 [RAPPROCHEMENT_CATALOGUE_CAMPAGNE.md](RAPPROCHEMENT_CATALOGUE_CAMPAGNE.md) regroupe 100 entrées en 39 catégories et relève les scripts des pages racine. Aucun test runtime.
+
+## Moteur embarqué
+
+[AUDIT_MOTEUR_CAMPAGNE.md](AUDIT_MOTEUR_CAMPAGNE.md) recense 163 appels room, 376 noms de fonctions C et 16/160 concordances de titre avec l'atlas. Lecture lexicale, non preuve d'exécution.
