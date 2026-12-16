@@ -1372,3 +1372,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 34 — file initiale canonique et transversale
 
 [RAPPROCHEMENT_FILE_INITIALE.md](RAPPROCHEMENT_FILE_INITIALE.md) compare 227 sujets initiaux aux chemins raster combat. Les termes génériques, œuvres et systèmes nécessitent une autre méthode de validation ; aucun ajout au compteur documentaire.
+
+## Passe 35 — œuvres et adaptations
+
+[MATRICE_OEUVRES.md](MATRICE_OEUVRES.md) extrait 16 lignes WORK/REF/XOVER du registre univers et fixe les critères de passage à la production. Statuts historiques non revérifiés en ligne ; aucun ajout au compteur documentaire.
