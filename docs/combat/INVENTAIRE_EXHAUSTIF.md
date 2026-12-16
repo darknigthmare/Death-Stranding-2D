@@ -1388,3 +1388,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 38 — VFX
 
 [AUDIT_VFX.md](AUDIT_VFX.md) distingue particules, sprites, techniques et dangers du moteur. Lecture statique uniquement ; aucune validation de rendu.
+
+## Passe 39 — poses physiques
+
+[INVENTAIRE_POSES.md](INVENTAIRE_POSES.md) recense 153 chemins de poses et portraits par groupe dans assets/fighters ; aucun nouveau total documentaire ni certification animation.
