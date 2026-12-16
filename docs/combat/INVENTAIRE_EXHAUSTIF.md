@@ -1304,3 +1304,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 17 — rapprochement équipements et bestiaire
 
 [RAPPROCHEMENT_EQUIPEMENTS.md](RAPPROCHEMENT_EQUIPEMENTS.md) : 293 lignes DS1-EQP, BST et TRN comparées aux chemins raster combat de main, 33 correspondances nominatives, 260 non rapprochées. Recherche stricte conservant les niveaux et variantes ; les traductions, synonymes et atlas nécessitent une seconde passe. Aucun statut absent déduit automatiquement. Les 57 entrées armes DS2 ne font pas partie de cette passe. Aucun ajout au compteur documentaire.
+
+## Passe 18 — rapprochement armement DS2
+
+[RAPPROCHEMENT_ARMES_DS2.md](RAPPROCHEMENT_ARMES_DS2.md) compare les 57 modèles du registre aux chemins combat de main. Les correspondances de famille ne valident pas les niveaux ni l'édition. Aucun ajout au compteur documentaire.
