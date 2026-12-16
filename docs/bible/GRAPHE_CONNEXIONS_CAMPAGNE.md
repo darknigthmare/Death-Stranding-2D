@@ -361,3 +361,7 @@ Extraction des appels room littéraux et de leurs propriétés left/right et app
 | v25_magellan_suite | right | v25_magellan_ecology | Oui |
 | v25_magellan_ecology | left | v25_magellan_suite | Oui |
 | v25_wilder_night | left | d2_au_wilder | Oui |
+
+## Résolution des huit références hors inventaire initial
+
+Les cinq destinations distinctes sont présentes sous d'autres formes : `v_relay` et `v_hub` dans des appels `R(...)`, `o_relay`, `o_hub` et `h_hub` dans des objets JSON avec id, name, gx, gy et width. Les huit occurrences sont donc rapprochées textuellement ; aucune cible cassée démontrée. L'inventaire des 163 appels room n'est pas exhaustif du monde : ajouter les déclarations R et les objets de salles au prochain audit. Les portails D et les objets to doivent également être recensés.
