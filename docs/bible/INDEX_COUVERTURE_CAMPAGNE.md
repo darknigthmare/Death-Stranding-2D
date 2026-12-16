@@ -359,3 +359,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Matrice individuelle des secteurs
 
 [MATRICE_SECTEURS.md](MATRICE_SECTEURS.md) recense 160 secteurs et leurs objectifs historiques, sans déduire leur implémentation.
+
+## Matrice des commandes
+
+[MATRICE_COMMANDES.md](MATRICE_COMMANDES.md) extrait 75 commandes historiques, objectifs et conséquences ; aucune implémentation déduite.
