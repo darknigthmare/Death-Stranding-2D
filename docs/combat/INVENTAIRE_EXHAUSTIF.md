@@ -1276,3 +1276,7 @@ Source : [content.js](../../modes/echos-de-la-greve/content.js), main. Données 
 ### Rectification de méthode
 
 Les totaux précédents sont des lignes documentaires avec recouvrements, pas un dénominateur de complétion. Avant génération, relier les candidats aux IDs existants puis vérifier séparément source, fichier, animation, intégration et test. Les références secondaires et classifications des installations DS2 doivent être revérifiées. Les cinq catalogues campagne restent non lus.
+
+## Passe 11 — catalogue campagne réellement lu
+
+Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits des cinq fichiers campagne/catalogue/lot-01.js à lot-05.js, 20 par lot. Les chaînes d'image embarquées sont présentes dans les sources ; aucun décodage ni test runtime effectué. L'en-tête du premier lot déclare sourceCount 87 et uniqueSources 86 : ces unités ne sont pas assimilables aux 100 IDs extraits. Rapprocher les noms et catégories de l'annexe avec les candidats existants avant de commander de nouveaux sprites. Cette passe clôt la lecture des cinq lots, pas la validation graphique.
