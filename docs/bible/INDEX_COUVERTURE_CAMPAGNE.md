@@ -355,3 +355,7 @@ Extraction des titres de la bible générale restaurée, sans modifier son texte
 ## État de preuve
 
 Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes principales, 45 secondaires, 4 centres, 24 habitants/installations et 6 rencontres. Ces volumes restent des objectifs. Le catalogue campagne contient 100 entrées déjà inventoriées dans ../combat/INVENTAIRE_CAMPAGNE.md. Les modes de combat et Les Nœuds rompus ne prouvent pas la réalisation de La Ligne silencieuse.
+
+## Matrice individuelle des secteurs
+
+[MATRICE_SECTEURS.md](MATRICE_SECTEURS.md) recense 160 secteurs et leurs objectifs historiques, sans déduire leur implémentation.
