@@ -250,3 +250,21 @@ Graphe consolidé : 211 salles, 465 occurrences. Les verrous sont ignorés et le
 | h_walk | h_court | portal |
 
 Un arc sans inverse direct peut avoir un retour indirect ou être volontaire. Vérifier les portails conditionnels et les ajouts runtime avant correction.
+
+## Mutations latérales retrouvées
+
+9 affectations littérales W.byId ; graphe augmenté (union, sans ordre ni conditions) : 160 identifiants atteignables depuis arrival.
+
+| Source | Direction | Destination |
+|---|---|---|
+| terminal | right | v_threshold |
+| v_relay | right | f_edge |
+| f_relay | right | p_entry |
+| p_relay | right | i_entry |
+| i_relay | right | m_entry |
+| m_relay | right | u_entry |
+| u_relay | right | l_entry |
+| l_relay | right | o_entry |
+| o_relay | right | h_entry |
+
+Ce calcul est une approximation optimiste et non un état exécutable.
