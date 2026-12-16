@@ -1360,3 +1360,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 31 — écarts dojo et interface
 
 [AUDIT_ECARTS_DOJO.md](AUDIT_ECARTS_DOJO.md) compare les cinq derniers fichiers divergents. Couverture textuelle des 18 fichiers achevée ; validation sémantique et tests restent ouverts.
+
+## Passe 32 — costumes et accessoires
+
+[RAPPROCHEMENT_COSTUMES.md](RAPPROCHEMENT_COSTUMES.md) rapproche les 82 unités CST par alias ciblés et distingue le wardrobe déclaré des bases statiques. Aucun ajout au compteur documentaire ; les non-rapprochés ne sont pas des absences attestées.
