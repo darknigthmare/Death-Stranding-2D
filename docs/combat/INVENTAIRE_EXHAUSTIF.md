@@ -1332,3 +1332,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 24 — progression et modes annexes
 
 [AUDIT_PROGRESSION_MODES.md](AUDIT_PROGRESSION_MODES.md) recense neuf exercices, huit souvenirs et sept bases DS2 explicitement planifiées ; contrôle statique équipes et tournoi, risque de cohérence des restrictions de modes à tester. Pas de nouveau compteur documentaire.
+
+## Passe 25 — commandes, réseau et campagne
+
+[AUDIT_COMMANDES_RESEAU_CAMPAGNE.md](AUDIT_COMMANDES_RESEAU_CAMPAGNE.md) recense les commandes, profils, restrictions réseau et chapitres du simulateur. Lecture statique sans recette réseau ou matérielle ; aucun ajout au compteur documentaire.
