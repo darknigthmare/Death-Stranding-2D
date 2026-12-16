@@ -399,3 +399,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Graphe consolidé
 
 [GRAPHE_CONSOLIDE_CAMPAGNE.md](GRAPHE_CONSOLIDE_CAMPAGNE.md) recense 465 connexions sur 211 identifiants ; 0 cibles hors inventaire, 0 échecs de lecture. Contrôle statique.
+
+## Connectivité statique
+
+[AUDIT_CONNECTIVITE_CAMPAGNE.md](AUDIT_CONNECTIVITE_CAMPAGNE.md) analyse les parcours depuis et vers arrival et les arcs sans inverse direct, sans simuler les conditions.
