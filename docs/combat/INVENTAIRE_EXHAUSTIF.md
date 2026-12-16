@@ -1344,3 +1344,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 27 — ascendance des checkpoints
 
 [AUDIT_ASCENDANCE.md](AUDIT_ASCENDANCE.md) documente la comparaison Git des trois checkpoints avec main, en distinguant commits exclusifs et différences historiques. Aucun merge ni suppression.
+
+## Passe 28 — reprise des modifications historiques
+
+[AUDIT_REPRISE_CHECKPOINTS.md](AUDIT_REPRISE_CHECKPOINTS.md) compare chaque changement checkpoint depuis la base commune à son état dans main. Les différences restent à examiner sémantiquement ; aucune récupération automatique.
