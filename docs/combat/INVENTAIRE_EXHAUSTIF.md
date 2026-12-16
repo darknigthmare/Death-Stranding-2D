@@ -1060,3 +1060,144 @@ Les modèles et noms non vérifiés sont des candidats. Les composants et états
 | TRN-096 | Environnement et états (unités de production) | Éclairage diurne | Unité technique proposée ; applicabilité et géométrie à vérifier |
 
 Contrôler les modules existants avant découpe. Un véhicule reçoit des vues cohérentes, pivots, collisions, animations de déplacement et états de chargement selon son rôle. Les effets environnementaux sont partagés entre stages quand compatibles. Les structures héritées de DS1 doivent être confirmées dans DS2 avant attribution canonique.
+
+## Passe 9 — récit, lieux secondaires, interface et animation
+
+Les chapitres DS1 sont des unités narratives à rapprocher de la campagne 2D ; les intitulés anglais et leur ordre doivent être vérifiés contre le jeu. Les lieux sont des candidats de scène, non des arènes obligatoires. Les interfaces et animations sont des unités de production proposées, pas des assets canoniques uniques.
+
+| ID | Domaine | Sujet | État |
+|---|---|---|---|
+| SYS-001 | Chapitres DS1 | Prologue Porter | À rapprocher / confirmer ; absence non démontrée |
+| SYS-002 | Chapitres DS1 | Episode 1 Bridget | À rapprocher / confirmer ; absence non démontrée |
+| SYS-003 | Chapitres DS1 | Episode 2 Amelie | À rapprocher / confirmer ; absence non démontrée |
+| SYS-004 | Chapitres DS1 | Episode 3 Fragile | À rapprocher / confirmer ; absence non démontrée |
+| SYS-005 | Chapitres DS1 | Episode 4 Unger | À rapprocher / confirmer ; absence non démontrée |
+| SYS-006 | Chapitres DS1 | Episode 5 Mama | À rapprocher / confirmer ; absence non démontrée |
+| SYS-007 | Chapitres DS1 | Episode 6 Deadman | À rapprocher / confirmer ; absence non démontrée |
+| SYS-008 | Chapitres DS1 | Episode 7 Clifford | À rapprocher / confirmer ; absence non démontrée |
+| SYS-009 | Chapitres DS1 | Episode 8 Heartman | À rapprocher / confirmer ; absence non démontrée |
+| SYS-010 | Chapitres DS1 | Episode 9 Higgs | À rapprocher / confirmer ; absence non démontrée |
+| SYS-011 | Chapitres DS1 | Episode 10 Die-Hardman | À rapprocher / confirmer ; absence non démontrée |
+| SYS-012 | Chapitres DS1 | Episode 11 Clifford Unger | À rapprocher / confirmer ; absence non démontrée |
+| SYS-013 | Chapitres DS1 | Episode 12 Bridges | À rapprocher / confirmer ; absence non démontrée |
+| SYS-014 | Chapitres DS1 | Episode 13 Sam Strand | À rapprocher / confirmer ; absence non démontrée |
+| SYS-015 | Chapitres DS1 | Episode 14 Lou | À rapprocher / confirmer ; absence non démontrée |
+| SYS-016 | Chapitres DS1 | Episode 15 Tomorrow is in your hands | À rapprocher / confirmer ; absence non démontrée |
+| SYS-017 | Lieux et intérieurs candidats | Chambre privée Bridges | À rapprocher / confirmer ; absence non démontrée |
+| SYS-018 | Lieux et intérieurs candidats | Douche | À rapprocher / confirmer ; absence non démontrée |
+| SYS-019 | Lieux et intérieurs candidats | Toilettes | À rapprocher / confirmer ; absence non démontrée |
+| SYS-020 | Lieux et intérieurs candidats | Garage Bridges | À rapprocher / confirmer ; absence non démontrée |
+| SYS-021 | Lieux et intérieurs candidats | Salle de briefing | À rapprocher / confirmer ; absence non démontrée |
+| SYS-022 | Lieux et intérieurs candidats | Salle médicale | À rapprocher / confirmer ; absence non démontrée |
+| SYS-023 | Lieux et intérieurs candidats | Laboratoire BB | À rapprocher / confirmer ; absence non démontrée |
+| SYS-024 | Lieux et intérieurs candidats | Salle de Heartman | À rapprocher / confirmer ; absence non démontrée |
+| SYS-025 | Lieux et intérieurs candidats | Atelier Mama | À rapprocher / confirmer ; absence non démontrée |
+| SYS-026 | Lieux et intérieurs candidats | Refuge Lockne | À rapprocher / confirmer ; absence non démontrée |
+| SYS-027 | Lieux et intérieurs candidats | Abri prepper | À rapprocher / confirmer ; absence non démontrée |
+| SYS-028 | Lieux et intérieurs candidats | Terminal de livraison | À rapprocher / confirmer ; absence non démontrée |
+| SYS-029 | Lieux et intérieurs candidats | Incinérateur intérieur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-030 | Lieux et intérieurs candidats | Usine abandonnée DC intérieur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-031 | Lieux et intérieurs candidats | Circuit DC | À rapprocher / confirmer ; absence non démontrée |
+| SYS-032 | Lieux et intérieurs candidats | Tranchées WWI | À rapprocher / confirmer ; absence non démontrée |
+| SYS-033 | Lieux et intérieurs candidats | Ruines WWII | À rapprocher / confirmer ; absence non démontrée |
+| SYS-034 | Lieux et intérieurs candidats | Jungle Vietnam | À rapprocher / confirmer ; absence non démontrée |
+| SYS-035 | Lieux et intérieurs candidats | Grève Amelie | À rapprocher / confirmer ; absence non démontrée |
+| SYS-036 | Lieux et intérieurs candidats | Grève Cliff | À rapprocher / confirmer ; absence non démontrée |
+| SYS-037 | Lieux et intérieurs candidats | Grève Higgs | À rapprocher / confirmer ; absence non démontrée |
+| SYS-038 | Lieux et intérieurs candidats | Maison Sam DS2 | À rapprocher / confirmer ; absence non démontrée |
+| SYS-039 | Lieux et intérieurs candidats | Cabine Magellan | À rapprocher / confirmer ; absence non démontrée |
+| SYS-040 | Lieux et intérieurs candidats | Passerelle Magellan | À rapprocher / confirmer ; absence non démontrée |
+| SYS-041 | Lieux et intérieurs candidats | Hangar Magellan | À rapprocher / confirmer ; absence non démontrée |
+| SYS-042 | Lieux et intérieurs candidats | Salle médicale Magellan | À rapprocher / confirmer ; absence non démontrée |
+| SYS-043 | Lieux et intérieurs candidats | Quartiers équipage | À rapprocher / confirmer ; absence non démontrée |
+| SYS-044 | Lieux et intérieurs candidats | Cuisine Magellan | À rapprocher / confirmer ; absence non démontrée |
+| SYS-045 | Lieux et intérieurs candidats | Grève Neil | À rapprocher / confirmer ; absence non démontrée |
+| SYS-046 | Lieux et intérieurs candidats | Mine DS2 intérieur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-047 | Lieux et intérieurs candidats | Station monorail | À rapprocher / confirmer ; absence non démontrée |
+| SYS-048 | Lieux et intérieurs candidats | Refuge animalier | À rapprocher / confirmer ; absence non démontrée |
+| SYS-049 | HUD et interfaces (unités techniques) | Jauge santé | À rapprocher / confirmer ; absence non démontrée |
+| SYS-050 | HUD et interfaces (unités techniques) | Jauge endurance | À rapprocher / confirmer ; absence non démontrée |
+| SYS-051 | HUD et interfaces (unités techniques) | Jauge équilibre | À rapprocher / confirmer ; absence non démontrée |
+| SYS-052 | HUD et interfaces (unités techniques) | Jauge BB | À rapprocher / confirmer ; absence non démontrée |
+| SYS-053 | HUD et interfaces (unités techniques) | Jauge batterie | À rapprocher / confirmer ; absence non démontrée |
+| SYS-054 | HUD et interfaces (unités techniques) | Jauge oxygène | À rapprocher / confirmer ; absence non démontrée |
+| SYS-055 | HUD et interfaces (unités techniques) | Jauge Chiral combat | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-056 | HUD et interfaces (unités techniques) | Jauge Cohésion | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-057 | HUD et interfaces (unités techniques) | Indicateur fret | À rapprocher / confirmer ; absence non démontrée |
+| SYS-058 | HUD et interfaces (unités techniques) | Indicateur dégâts conteneur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-059 | HUD et interfaces (unités techniques) | Carte réseau chiral | À rapprocher / confirmer ; absence non démontrée |
+| SYS-060 | HUD et interfaces (unités techniques) | Carte météo | À rapprocher / confirmer ; absence non démontrée |
+| SYS-061 | HUD et interfaces (unités techniques) | Carte relief | À rapprocher / confirmer ; absence non démontrée |
+| SYS-062 | HUD et interfaces (unités techniques) | Menu équipement | À rapprocher / confirmer ; absence non démontrée |
+| SYS-063 | HUD et interfaces (unités techniques) | Roue armes | À rapprocher / confirmer ; absence non démontrée |
+| SYS-064 | HUD et interfaces (unités techniques) | Inventaire cargo | À rapprocher / confirmer ; absence non démontrée |
+| SYS-065 | HUD et interfaces (unités techniques) | Fabrication | À rapprocher / confirmer ; absence non démontrée |
+| SYS-066 | HUD et interfaces (unités techniques) | Construction PCC | À rapprocher / confirmer ; absence non démontrée |
+| SYS-067 | HUD et interfaces (unités techniques) | Terminal livraison | À rapprocher / confirmer ; absence non démontrée |
+| SYS-068 | HUD et interfaces (unités techniques) | Écran évaluation livraison | À rapprocher / confirmer ; absence non démontrée |
+| SYS-069 | HUD et interfaces (unités techniques) | Likes | À rapprocher / confirmer ; absence non démontrée |
+| SYS-070 | HUD et interfaces (unités techniques) | Connexion installation | À rapprocher / confirmer ; absence non démontrée |
+| SYS-071 | HUD et interfaces (unités techniques) | Hologramme interlocuteur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-072 | HUD et interfaces (unités techniques) | Scanner Odradek | À rapprocher / confirmer ; absence non démontrée |
+| SYS-073 | HUD et interfaces (unités techniques) | Détection BT | À rapprocher / confirmer ; absence non démontrée |
+| SYS-074 | HUD et interfaces (unités techniques) | Alerte MULE | À rapprocher / confirmer ; absence non démontrée |
+| SYS-075 | HUD et interfaces (unités techniques) | Sélection combattant | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-076 | HUD et interfaces (unités techniques) | Sélection costume | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-077 | HUD et interfaces (unités techniques) | Sélection stage | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-078 | HUD et interfaces (unités techniques) | Écran versus | À rapprocher / confirmer ; absence non démontrée |
+| SYS-079 | HUD et interfaces (unités techniques) | Chronomètre combat | À rapprocher / confirmer ; absence non démontrée |
+| SYS-080 | HUD et interfaces (unités techniques) | Annonce manche | À rapprocher / confirmer ; absence non démontrée |
+| SYS-081 | HUD et interfaces (unités techniques) | Écran KO | À rapprocher / confirmer ; absence non démontrée |
+| SYS-082 | HUD et interfaces (unités techniques) | Écran résultats | À rapprocher / confirmer ; absence non démontrée |
+| SYS-083 | HUD et interfaces (unités techniques) | Écran boss phases | À rapprocher / confirmer ; absence non démontrée |
+| SYS-084 | HUD et interfaces (unités techniques) | Dojo données coups | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-085 | HUD et interfaces (unités techniques) | Tournoi tableau | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-086 | HUD et interfaces (unités techniques) | Galerie | Fonction déclarée dans README ; couverture graphique à contrôler |
+| SYS-087 | HUD et interfaces (unités techniques) | Sous-titres | À rapprocher / confirmer ; absence non démontrée |
+| SYS-088 | HUD et interfaces (unités techniques) | Options accessibilité | À rapprocher / confirmer ; absence non démontrée |
+| SYS-089 | Animations et audio (unités techniques) | Marche chargée | À rapprocher / confirmer ; absence non démontrée |
+| SYS-090 | Animations et audio (unités techniques) | Course chargée | À rapprocher / confirmer ; absence non démontrée |
+| SYS-091 | Animations et audio (unités techniques) | Équilibre gauche | À rapprocher / confirmer ; absence non démontrée |
+| SYS-092 | Animations et audio (unités techniques) | Équilibre droite | À rapprocher / confirmer ; absence non démontrée |
+| SYS-093 | Animations et audio (unités techniques) | Chute | À rapprocher / confirmer ; absence non démontrée |
+| SYS-094 | Animations et audio (unités techniques) | Relèvement | À rapprocher / confirmer ; absence non démontrée |
+| SYS-095 | Animations et audio (unités techniques) | Escalade | À rapprocher / confirmer ; absence non démontrée |
+| SYS-096 | Animations et audio (unités techniques) | Traversée rivière | À rapprocher / confirmer ; absence non démontrée |
+| SYS-097 | Animations et audio (unités techniques) | Glissade | À rapprocher / confirmer ; absence non démontrée |
+| SYS-098 | Animations et audio (unités techniques) | Saut | À rapprocher / confirmer ; absence non démontrée |
+| SYS-099 | Animations et audio (unités techniques) | Accroupissement | À rapprocher / confirmer ; absence non démontrée |
+| SYS-100 | Animations et audio (unités techniques) | Furtivité | À rapprocher / confirmer ; absence non démontrée |
+| SYS-101 | Animations et audio (unités techniques) | Retenir souffle | À rapprocher / confirmer ; absence non démontrée |
+| SYS-102 | Animations et audio (unités techniques) | Déployer Odradek | À rapprocher / confirmer ; absence non démontrée |
+| SYS-103 | Animations et audio (unités techniques) | Rétracter Odradek | À rapprocher / confirmer ; absence non démontrée |
+| SYS-104 | Animations et audio (unités techniques) | Ramasser colis | À rapprocher / confirmer ; absence non démontrée |
+| SYS-105 | Animations et audio (unités techniques) | Déposer colis | À rapprocher / confirmer ; absence non démontrée |
+| SYS-106 | Animations et audio (unités techniques) | Empiler colis | À rapprocher / confirmer ; absence non démontrée |
+| SYS-107 | Animations et audio (unités techniques) | Arrimer fret | À rapprocher / confirmer ; absence non démontrée |
+| SYS-108 | Animations et audio (unités techniques) | Livraison terminal | À rapprocher / confirmer ; absence non démontrée |
+| SYS-109 | Animations et audio (unités techniques) | Monter véhicule | À rapprocher / confirmer ; absence non démontrée |
+| SYS-110 | Animations et audio (unités techniques) | Descendre véhicule | À rapprocher / confirmer ; absence non démontrée |
+| SYS-111 | Animations et audio (unités techniques) | Réparer conteneur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-112 | Animations et audio (unités techniques) | Boire | À rapprocher / confirmer ; absence non démontrée |
+| SYS-113 | Animations et audio (unités techniques) | Manger cryptobiote | À rapprocher / confirmer ; absence non démontrée |
+| SYS-114 | Animations et audio (unités techniques) | Apaiser BB | À rapprocher / confirmer ; absence non démontrée |
+| SYS-115 | Animations et audio (unités techniques) | Repos | À rapprocher / confirmer ; absence non démontrée |
+| SYS-116 | Animations et audio (unités techniques) | Téléportation Grève | À rapprocher / confirmer ; absence non démontrée |
+| SYS-117 | Animations et audio (unités techniques) | Repatriation | À rapprocher / confirmer ; absence non démontrée |
+| SYS-118 | Animations et audio (unités techniques) | Son pas par matériau | À rapprocher / confirmer ; absence non démontrée |
+| SYS-119 | Animations et audio (unités techniques) | Son pluie | À rapprocher / confirmer ; absence non démontrée |
+| SYS-120 | Animations et audio (unités techniques) | Son vent | À rapprocher / confirmer ; absence non démontrée |
+| SYS-121 | Animations et audio (unités techniques) | Son scanner | À rapprocher / confirmer ; absence non démontrée |
+| SYS-122 | Animations et audio (unités techniques) | Son alerte BT | À rapprocher / confirmer ; absence non démontrée |
+| SYS-123 | Animations et audio (unités techniques) | Son BB | À rapprocher / confirmer ; absence non démontrée |
+| SYS-124 | Animations et audio (unités techniques) | Son terminal | À rapprocher / confirmer ; absence non démontrée |
+| SYS-125 | Animations et audio (unités techniques) | Son moteur | À rapprocher / confirmer ; absence non démontrée |
+| SYS-126 | Animations et audio (unités techniques) | Son freinage | À rapprocher / confirmer ; absence non démontrée |
+| SYS-127 | Animations et audio (unités techniques) | Son impact | À rapprocher / confirmer ; absence non démontrée |
+| SYS-128 | Animations et audio (unités techniques) | Son interface | À rapprocher / confirmer ; absence non démontrée |
+| SYS-129 | Animations et audio (unités techniques) | Ambiance Grève | À rapprocher / confirmer ; absence non démontrée |
+| SYS-130 | Animations et audio (unités techniques) | Ambiance laboratoire | À rapprocher / confirmer ; absence non démontrée |
+| SYS-131 | Animations et audio (unités techniques) | Ambiance camp | À rapprocher / confirmer ; absence non démontrée |
+| SYS-132 | Animations et audio (unités techniques) | Ambiance Magellan | À rapprocher / confirmer ; absence non démontrée |
+
+La campagne principale reste à auditer directement via ses cinq lots de catalogue. Les missions et chapitres DS2 ne sont pas inventés en l’absence de source vérifiée. Pour chaque scène, lier les acteurs, costumes, lieu, props, dialogues, audio et conditions de progression ; mutualiser les assets avec le combat lorsque compatibles.
