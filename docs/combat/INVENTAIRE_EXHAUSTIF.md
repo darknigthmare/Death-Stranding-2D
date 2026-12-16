@@ -1376,3 +1376,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 35 — œuvres et adaptations
 
 [MATRICE_OEUVRES.md](MATRICE_OEUVRES.md) extrait 16 lignes WORK/REF/XOVER du registre univers et fixe les critères de passage à la production. Statuts historiques non revérifiés en ligne ; aucun ajout au compteur documentaire.
+
+## Passe 36 — références complémentaires assets.js
+
+[AUDIT_REFERENCES_COMPLEMENTAIRES.md](AUDIT_REFERENCES_COMPLEMENTAIRES.md) vérifie 29 références supplémentaires par chemin et SHA dans main ; recouvrements possibles, aucune certification visuelle.
