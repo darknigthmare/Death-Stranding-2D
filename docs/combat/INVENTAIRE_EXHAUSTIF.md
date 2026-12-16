@@ -1292,3 +1292,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 14 — chemins calculés du socle
 
 [AUDIT_CHEMINS_CALCULES.md](AUDIT_CHEMINS_CALCULES.md) : reconstruction statique de 311 références, 305 chemins uniques, zéro absent de main. 150 slots stage (25 configurations × panorama et cinq couches), 95 slots combattants, 48 illustrations narratives, 18 slots boss/effets. Les références recouvrent les autres inventaires ; ne pas additionner comme assets uniques. Les chemins ont été reconstruits à partir des expressions, sans exécuter le moteur. Les variantes de garde-robe, autres props et branches non couvertes restent à contrôler.
+
+## Passe 15 — matrice de couverture
+
+[MATRICE_COUVERTURE.md](MATRICE_COUVERTURE.md) reclasse les 66 entrées statiques : 18 portraits, 33 autres bases, 4 ennemis, 11 panoramas. Les manquants déclarés dans README sont distingués des candidats non rapprochés. Un portrait ne démontre pas l'absence de corps ailleurs. Aucun ajout au compteur documentaire : reclassement des entrées existantes.
