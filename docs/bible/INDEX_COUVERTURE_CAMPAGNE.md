@@ -391,3 +391,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Connexions de campagne
 
 [GRAPHE_CONNEXIONS_CAMPAGNE.md](GRAPHE_CONNEXIONS_CAMPAGNE.md) recense 355 occurrences de connexions littérales ; 8 cibles hors inventaire. Contrôle statique, sans validation des accès.
+
+## Atlas consolidé
+
+[ATLAS_CONSOLIDE_MOTEUR.md](ATLAS_CONSOLIDE_MOTEUR.md) recense 211 occurrences et 211 identifiants distincts dans trois formats de déclaration ; remplace le périmètre de comptage limité aux appels room.
