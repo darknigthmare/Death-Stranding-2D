@@ -1308,3 +1308,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 18 — rapprochement armement DS2
 
 [RAPPROCHEMENT_ARMES_DS2.md](RAPPROCHEMENT_ARMES_DS2.md) compare les 57 modèles du registre aux chemins combat de main. Les correspondances de famille ne valident pas les niveaux ni l'édition. Aucun ajout au compteur documentaire.
+
+## Passe 19 — installations et lieux secondaires
+
+[RAPPROCHEMENT_LIEUX.md](RAPPROCHEMENT_LIEUX.md) compare 42 installations DS2 et 32 lieux secondaires aux chemins de stages et panoramas de main. Les correspondances nominatives ne certifient pas le lieu ; les absences de résultat ne sont pas des manquants attestés. Aucun ajout au compteur documentaire.
