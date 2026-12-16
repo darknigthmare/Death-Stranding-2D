@@ -395,3 +395,7 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 ## Atlas consolidé
 
 [ATLAS_CONSOLIDE_MOTEUR.md](ATLAS_CONSOLIDE_MOTEUR.md) recense 211 occurrences et 211 identifiants distincts dans trois formats de déclaration ; remplace le périmètre de comptage limité aux appels room.
+
+## Graphe consolidé
+
+[GRAPHE_CONSOLIDE_CAMPAGNE.md](GRAPHE_CONSOLIDE_CAMPAGNE.md) recense 465 connexions sur 211 identifiants ; 0 cibles hors inventaire, 0 échecs de lecture. Contrôle statique.
