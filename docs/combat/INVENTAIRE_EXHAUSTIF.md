@@ -1201,3 +1201,78 @@ Les chapitres DS1 sont des unités narratives à rapprocher de la campagne 2D ; 
 | SYS-132 | Animations et audio (unités techniques) | Ambiance Magellan | À rapprocher / confirmer ; absence non démontrée |
 
 La campagne principale reste à auditer directement via ses cinq lots de catalogue. Les missions et chapitres DS2 ne sont pas inventés en l’absence de source vérifiée. Pour chaque scène, lier les acteurs, costumes, lieu, props, dialogues, audio et conditions de progression ; mutualiser les assets avec le combat lorsque compatibles.
+
+## Passe 10 — techniques et récits déclarés dans le moteur
+
+Source : [content.js](../../modes/echos-de-la-greve/content.js), main. Données présentes dans le code ; recette et images non revérifiées. Adaptations du simulateur, non capacités canoniques automatiquement attestées.
+
+| Combattant | Type | Nom | État |
+|---|---|---|---|
+| Sam Porter Bridges | Technique Neutre | Bola de liaison (coût 28) | Déclarée |
+| Sam Porter Bridges | Technique Avant | Reprise d’appui (coût 14) | Déclarée |
+| Sam Porter Bridges | Technique Arrière | Parade au lien (coût 18) | Déclarée |
+| Sam Porter Bridges | Finalité | Cargaison sécurisée | Déclarée |
+| Sam Porter Bridges | Route | Livraison sans adresse | Déclarée |
+| Sam Porter Bridges | Scène intro | Le destinataire | Texte déclaré ; illustration à rapprocher |
+| Sam Porter Bridges | Scène rival | La dernière borne | Texte déclaré ; illustration à rapprocher |
+| Sam Porter Bridges | Scène ending | Accusé de réception | Texte déclaré ; illustration à rapprocher |
+| Fragile | Technique Neutre | Pas de Grève (coût 28) | Déclarée |
+| Fragile | Technique Avant | Éventail de pluie (coût 18) | Déclarée |
+| Fragile | Technique Arrière | Point de retour (coût 16) | Déclarée |
+| Fragile | Finalité | Dernier saut | Déclarée |
+| Fragile | Route | Le dernier quai | Déclarée |
+| Fragile | Scène intro | Double exemplaire | Texte déclaré ; illustration à rapprocher |
+| Fragile | Scène rival | La marque | Texte déclaré ; illustration à rapprocher |
+| Fragile | Scène ending | À l’abri | Texte déclaré ; illustration à rapprocher |
+| Higgs Monaghan | Technique Neutre | Marée noire (coût 28) | Déclarée |
+| Higgs Monaghan | Technique Avant | Empreinte d’or (coût 21) | Déclarée |
+| Higgs Monaghan | Technique Arrière | Faux départ (coût 14) | Déclarée |
+| Higgs Monaghan | Finalité | Rideau de goudron | Déclarée |
+| Higgs Monaghan | Route | Sans public | Déclarée |
+| Higgs Monaghan | Scène intro | Une salle comble | Texte déclaré ; illustration à rapprocher |
+| Higgs Monaghan | Scène rival | Le fermoir | Texte déclaré ; illustration à rapprocher |
+| Higgs Monaghan | Scène ending | Le rappel | Texte déclaré ; illustration à rapprocher |
+| Clifford Unger | Technique Neutre | Écho de section (coût 28) | Déclarée |
+| Clifford Unger | Technique Avant | Poste avancé (coût 18) | Déclarée |
+| Clifford Unger | Technique Arrière | Rappel de section (coût 16) | Déclarée |
+| Clifford Unger | Finalité | Rappel de section | Déclarée |
+| Clifford Unger | Route | La fréquence muette | Déclarée |
+| Clifford Unger | Scène intro | Trois notes | Texte déclaré ; illustration à rapprocher |
+| Clifford Unger | Scène rival | Le dernier émetteur | Texte déclaré ; illustration à rapprocher |
+| Clifford Unger | Scène ending | À l’écoute | Texte déclaré ; illustration à rapprocher |
+| Porteur MULE | Technique Neutre | Balayage de capteur (coût 28) | Déclarée |
+| Porteur MULE | Technique Avant | Consigne mobile (coût 18) | Déclarée |
+| Porteur MULE | Technique Arrière | Saisie de lot (coût 16) | Déclarée |
+| Porteur MULE | Finalité | Hors inventaire | Déclarée |
+| Porteur MULE | Route | L’inventaire du matin | Déclarée |
+| Porteur MULE | Scène intro | Dernière ligne | Texte déclaré ; illustration à rapprocher |
+| Porteur MULE | Scène rival | Le numéro de manche | Texte déclaré ; illustration à rapprocher |
+| Porteur MULE | Scène ending | Registre des départs | Texte déclaré ; illustration à rapprocher |
+| Die-Hardman | Technique Neutre | Ordre de maintien (coût 28) | Déclarée |
+| Die-Hardman | Technique Avant | Ligne d’arrêt (coût 18) | Déclarée |
+| Die-Hardman | Technique Arrière | Relève (coût 16) | Déclarée |
+| Die-Hardman | Finalité | Levée de consigne | Déclarée |
+| Die-Hardman | Route | Une porte ouverte | Déclarée |
+| Die-Hardman | Scène intro | Accès consigné | Texte déclaré ; illustration à rapprocher |
+| Die-Hardman | Scène rival | Le seuil | Texte déclaré ; illustration à rapprocher |
+| Die-Hardman | Scène ending | À portée de main | Texte déclaré ; illustration à rapprocher |
+| Mama | Technique Neutre | Point d’ancrage (coût 28) | Déclarée |
+| Mama | Technique Avant | Tablier (coût 18) | Déclarée |
+| Mama | Technique Arrière | Treuil (coût 16) | Déclarée |
+| Mama | Finalité | Travée de retour | Déclarée |
+| Mama | Route | La portée du fil | Déclarée |
+| Mama | Scène intro | Deux attaches | Texte déclaré ; illustration à rapprocher |
+| Mama | Scène rival | L’essai de charge | Texte déclaré ; illustration à rapprocher |
+| Mama | Scène ending | Une longueur de plus | Texte déclaré ; illustration à rapprocher |
+| Heartman | Technique Neutre | Impulsion témoin (coût 28) | Déclarée |
+| Heartman | Technique Avant | Mémoire de phase (coût 18) | Déclarée |
+| Heartman | Technique Arrière | Syncope du signal (coût 16) | Déclarée |
+| Heartman | Finalité | Intervalle | Déclarée |
+| Heartman | Route | La seconde de trop | Déclarée |
+| Heartman | Scène intro | La chaise | Texte déclaré ; illustration à rapprocher |
+| Heartman | Scène rival | Une place sur la Grève | Texte déclaré ; illustration à rapprocher |
+| Heartman | Scène ending | Les deux cercles | Texte déclaré ; illustration à rapprocher |
+
+### Rectification de méthode
+
+Les totaux précédents sont des lignes documentaires avec recouvrements, pas un dénominateur de complétion. Avant génération, relier les candidats aux IDs existants puis vérifier séparément source, fichier, animation, intégration et test. Les références secondaires et classifications des installations DS2 doivent être revérifiées. Les cinq catalogues campagne restent non lus.
