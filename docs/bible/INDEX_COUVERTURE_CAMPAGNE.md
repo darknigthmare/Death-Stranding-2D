@@ -386,4 +386,4 @@ Le document BIBLE_JEU.md déclare 10 régions, 160 secteurs, 30 commandes princi
 
 ## Atlas technique
 
-[ATLAS_TECHNIQUE_MOTEUR.md](ATLAS_TECHNIQUE_MOTEUR.md) extrait 83 salles avec coordonnées, groupe et largeur ; 22 groupes moteur. Contrôle statique.
+[ATLAS_TECHNIQUE_MOTEUR.md](ATLAS_TECHNIQUE_MOTEUR.md) recense les 163 salles avec coordonnées internes, dont 99 avec groupe explicite et 83 avec largeur explicite. Les paramètres omis restent à résoudre dans les constructeurs locaux. Contrôle statique.
