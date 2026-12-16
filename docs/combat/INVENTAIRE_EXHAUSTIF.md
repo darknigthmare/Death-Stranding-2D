@@ -1296,3 +1296,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 15 — matrice de couverture
 
 [MATRICE_COUVERTURE.md](MATRICE_COUVERTURE.md) reclasse les 66 entrées statiques : 18 portraits, 33 autres bases, 4 ennemis, 11 panoramas. Les manquants déclarés dans README sont distingués des candidats non rapprochés. Un portrait ne démontre pas l'absence de corps ailleurs. Aucun ajout au compteur documentaire : reclassement des entrées existantes.
+
+## Passe 16 — rapprochement nominatif
+
+[RAPPROCHEMENT_PERSONNAGES.md](RAPPROCHEMENT_PERSONNAGES.md) recense les chemins candidats pour 24 identités et équipements dans les 587 rasters combat. Strider et Machine Gun ne donnent aucun résultat nominatif, ce qui corrobore les lacunes déclarées dans README sans démontrer une absence sous un autre nom. Les nombres incluent sources, accessoires et illustrations ; ne pas assimiler aux poses uniques. Aucun nouveau sujet ajouté au compteur.
