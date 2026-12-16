@@ -1316,3 +1316,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 20 — synonymes et alias
 
 [RAPPROCHEMENT_ALIAS.md](RAPPROCHEMENT_ALIAS.md) : 33 candidats examinés avec alias manuels, 33 avec chemins apparentés. Les rapprochements génériques ne valident pas les intérieurs, versions ou scènes exactes. Pas de nouveau sujet ajouté.
+
+## Passe 21 — backlog original nominatif
+
+[BACKLOG_LIGNES_DE_MAREE.md](BACKLOG_LIGNES_DE_MAREE.md) associe les 70 bases existantes à leurs tâches restantes : 68 lots fonctionnels et deux kits à contrôler. Les 100 couches de parallaxe sont incluses dans les 20 lots stage. Aucun ajout au compteur documentaire.
