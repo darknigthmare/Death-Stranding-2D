@@ -1392,3 +1392,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 39 — poses physiques
 
 [INVENTAIRE_POSES.md](INVENTAIRE_POSES.md) recense 153 chemins de poses et portraits par groupe dans assets/fighters ; aucun nouveau total documentaire ni certification animation.
+
+## Passe 40 — compléments de poses et présentation
+
+[INVENTAIRE_POSES_COMPLEMENTS.md](INVENTAIRE_POSES_COMPLEMENTS.md) recense 153 chemins dans quatre familles hors fighters ; inclut des ressources non personnages, sans double comptage du total général.
