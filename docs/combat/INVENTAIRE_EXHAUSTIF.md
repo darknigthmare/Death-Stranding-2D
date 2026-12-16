@@ -1356,3 +1356,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 30 — écarts documentaires historiques
 
 [AUDIT_ECARTS_DOCUMENTATION.md](AUDIT_ECARTS_DOCUMENTATION.md) compare cinq fichiers de documentation et recherche ; les différences ne prouvent pas une perte d'exigences.
+
+## Passe 31 — écarts dojo et interface
+
+[AUDIT_ECARTS_DOJO.md](AUDIT_ECARTS_DOJO.md) compare les cinq derniers fichiers divergents. Couverture textuelle des 18 fichiers achevée ; validation sémantique et tests restent ouverts.
