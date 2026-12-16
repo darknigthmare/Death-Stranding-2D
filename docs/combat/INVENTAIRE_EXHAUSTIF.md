@@ -1380,3 +1380,7 @@ Voir [INVENTAIRE_CAMPAGNE.md](INVENTAIRE_CAMPAGNE.md) : 100 IDs uniques extraits
 ## Passe 36 — références complémentaires assets.js
 
 [AUDIT_REFERENCES_COMPLEMENTAIRES.md](AUDIT_REFERENCES_COMPLEMENTAIRES.md) vérifie 29 références supplémentaires par chemin et SHA dans main ; recouvrements possibles, aucune certification visuelle.
+
+## Passe 37 — audio
+
+[AUDIT_AUDIO.md](AUDIT_AUDIO.md) recense 21 presets d'ambiance et 8 signatures synthétiques, 0 fichier audio autonome identifié par extension. Lecture statique, aucune écoute ni recette actuelle.
