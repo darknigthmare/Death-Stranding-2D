@@ -2,6 +2,8 @@
 
 ## Bible du mode de combat de Death Stranding 2D
 
+**Audit franchise du 15 décembre 2026 :** [Inventaire maître des contenus présents et à rapprocher](INVENTAIRE_EXHAUSTIF.md). Annexe évolutive couvrant le canon, les adaptations, les originaux et les domaines transversaux ; ne constitue pas encore une certification exhaustive.
+
 **Édition de conception du 18 novembre 2026, mise à jour du 27 novembre 2026 · Périmètre : l’ensemble de l’univers Death Stranding.**
 
 **Livraison courante : [premier kit et première rencontre des Lignes de Marée](#ldm-premier-jouable-20261127) — Balise en duel/dojo libre/relais, Consignateur en Boss Battle, 48 images natives directionnelles et objets séparés.**
